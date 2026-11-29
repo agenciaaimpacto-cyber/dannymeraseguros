@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL DIA",
+      "text": "La CMF confirmo que la industria aseguradora **gano US$1.311 millones** en 2025"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El mercado asegurador chileno",
+        "cerro el año con ventas por"
+      ],
+      "sub": "MMUS$17.737, un alza real de 9,3% frente a 2024."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Los seguros generales subieron",
+        "**49% sus utilidades**, en terminos reales"
+      ],
+      "sub": "Impulsados en parte por el resultado de sus inversiones."
+    },
+    {
+      "type": "proof",
+      "tag": "INFORME CMF, 5 MAY 2026",
+      "text": "Utilidades totales: **MMUS$1.311,2** — vida MMUS$983,2, generales MMUS$328",
+      "source": "Fuente: Diario Estrategia"
+    },
+    {
+      "type": "cta",
+      "text": "La prima no usada de tu seguro **tambien es tuya**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}

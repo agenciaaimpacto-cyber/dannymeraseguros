@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "La industria aseguradora gano **US$1.311 millones** en 2025 — tu prima no usada no es parte de esa cifra"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ese numero lo publico",
+        "la propia CMF, el regulador."
+      ],
+      "sub": "Ventas por MMUS$17.737 en el año, con un alza real de 9,3%."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La parte de tu prima que no se consumio",
+        "**no es ganancia de la aseguradora.**"
+      ],
+      "sub": "Es tuya. La ley obliga a devolvertela si te cambias a un seguro mas barato."
+    },
+    {
+      "type": "proof",
+      "tag": "CIRCULAR CMF N° 2.114",
+      "text": "La prima pagada y **no consumida** debe quedar a tu disposicion, reajustada en UF",
+      "source": "Fuente: CMF"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber cuanto te corresponde a **ti?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}

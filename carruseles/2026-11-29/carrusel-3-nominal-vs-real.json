@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Un mismo dato de la industria aseguradora puede aparecer como **22%** en una nota y **9,3%** en otra"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es un error.",
+        "Son dos formas distintas"
+      ],
+      "sub": "de medir el mismo crecimiento de un año a otro."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un numero es **nominal** (sin ajustar)",
+        "el otro es **real** (ajustado por inflacion)"
+      ],
+      "sub": "La CMF, el regulador, siempre informa sus cifras oficiales en terminos reales."
+    },
+    {
+      "type": "proof",
+      "tag": "CIERRE 2025",
+      "text": "La AACh reporto un alza **nominal** de 22% en utilidades; la CMF, un alza **real** de 9,3% en ventas",
+      "source": "Fuente: Diario Financiero y Diario Estrategia"
+    },
+    {
+      "type": "cta",
+      "text": "Lo mismo vale para tu seguro: **pide siempre la fuente**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}
