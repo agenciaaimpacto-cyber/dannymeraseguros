@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "MITO COMUN",
+      "text": "Cambiarte de seguro de desgravamen **no te quita el credito** ni te cambia las condiciones"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El seguro y el credito",
+        "son **dos contratos distintos.**"
+      ],
+      "sub": "El banco te presta la plata. La aseguradora cubre el riesgo. Son cosas separadas."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu credito sigue igual:",
+        "**mismo plazo, mismo monto, misma tasa.**"
+      ],
+      "sub": "Lo unico que cambia es quien asegura el saldo si te pasa algo."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N° 20.448",
+      "text": "El banco **no puede condicionar** tu credito a que mantengas su seguro",
+      "source": "Fuente: CMF Educa, Art. 8"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres revisar tu caso **sin compromiso?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}

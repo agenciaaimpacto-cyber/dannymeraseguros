@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL DIA",
+      "text": "Las tarjetas de credito en Chile tendran una **hoja resumen igual** para todos los bancos"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Lo exige un reglamento",
+        "del **Ministerio de Economia.**"
+      ],
+      "sub": "Decreto Supremo N 75, publicado en el Diario Oficial."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Simulaciones de cuanto pagarias,",
+        "**comisiones claras,** glosario simple."
+      ],
+      "sub": "Para que compares entre tarjetas sin letra chica."
+    },
+    {
+      "type": "proof",
+      "tag": "MISMO PRINCIPIO",
+      "text": "Estandarizar documentos financieros es **para que entiendas** lo que firmas",
+      "source": "Fuente: Chocale, 6 nov 2026"
+    },
+    {
+      "type": "cta",
+      "text": "En tu seguro de desgravamen hacemos **la misma lectura.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu poliza y tu resumen de credito."
+    }
+  ]
+}

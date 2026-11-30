@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Tienes derecho a pedir una **hoja resumen** de cualquier producto financiero que te vendan"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Lo exige la Ley N 20.555,",
+        "conocida como **SERNAC Financiero.**"
+      ],
+      "sub": "Busca que sepas que es obligatorio y que es voluntario."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un seguro vendido junto a tu credito",
+        "**tiene que ir aparte,** en su propio contrato."
+      ],
+      "sub": "No puede quedar mezclado ni asumido como parte del credito."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N° 20.555",
+      "text": "El consumidor debe **manifestar expresamente** su voluntad de contratar el seguro",
+      "source": "Fuente: SERNAC"
+    },
+    {
+      "type": "cta",
+      "text": "Si nunca te explicaron esto, **puede que tengas algo que recuperar.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso."
+    }
+  ]
+}
