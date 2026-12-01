@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL DIA",
+      "text": "Hoy debia entrar en vigencia la nueva Ley de Proteccion de Datos. **El Congreso decidio postergarla.**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El Senado aprobo la postergacion",
+        "el **28 de octubre.**"
+      ],
+      "sub": "33 votos a favor, 6 en contra."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La Camara de Diputados",
+        "**la aprobo despues.**"
+      ],
+      "sub": "La nueva fecha: 15 de octubre de 2027."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N° 21.719",
+      "text": "La postergacion da tiempo para **instalar la nueva Agencia** de Proteccion de Datos",
+      "source": "Fuente: Diario Estrategia, 1 dic 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Mientras tanto, seguimos protegiendo tus datos **como ya exige la ley de hoy.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso."
+    }
+  ]
+}

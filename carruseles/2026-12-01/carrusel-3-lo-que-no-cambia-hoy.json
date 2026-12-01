@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "La ley nueva se posterga, pero **la que ya existe sigue rigiendo hoy**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La Ley N 19.628",
+        "**no se va a ninguna parte.**"
+      ],
+      "sub": "Es la que protege tus datos mientras la nueva Agencia se instala."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Eso aplica igual",
+        "**a tu tramite de desgravamen.**"
+      ],
+      "sub": "Tu carnet, tu poliza y tu resumen de credito siguen protegidos hoy."
+    },
+    {
+      "type": "stat",
+      "number": "2027",
+      "unit": "octubre",
+      "text": "es la nueva fecha en que entra en vigencia la ley que **endurece aun mas** esa proteccion"
+    },
+    {
+      "type": "cta",
+      "text": "No necesitas esperar a una nueva ley **para recuperar tu prima.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso hoy."
+    }
+  ]
+}

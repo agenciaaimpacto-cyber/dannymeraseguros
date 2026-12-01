@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Pedirte tu carnet, tu poliza y tu resumen de credito **no significa que esa informacion quede expuesta**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Esos documentos se usan",
+        "**solo para evaluar tu caso.**"
+      ],
+      "sub": "Cuantas cuotas pagaste, que compania te asegura hoy, y si los datos coinciden contigo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No se publican ni se comparten",
+        "**con nadie fuera de tu tramite.**"
+      ],
+      "sub": "La ley ya obliga a toda empresa a usar tus datos solo para el fin que te informo."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N° 19.628",
+      "text": "Quien trata tus datos personales debe hacerlo **solo para los fines** que te informo",
+      "source": "Fuente: Ley sobre Proteccion de la Vida Privada"
+    },
+    {
+      "type": "cta",
+      "text": "Si te da desconfianza enviar tus documentos, **hablemos primero.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te explico el proceso antes de pedirte nada."
+    }
+  ]
+}
