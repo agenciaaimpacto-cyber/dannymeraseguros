@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "El banco o la casa comercial elige la aseguradora de tu seguro de desgravamen **por convenio, no por ti**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ese convenio es entre la institucion",
+        "**y una aseguradora especifica.**"
+      ],
+      "sub": "No es necesariamente la mas economica para tu caso."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley no te obliga a quedarte",
+        "**con esa aseguradora.**"
+      ],
+      "sub": "Puedes portar tu seguro de desgravamen a una compania mas barata."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N 21.236",
+      "text": "Tienes derecho a **portar** tu seguro de desgravamen a otra compania",
+      "source": "Fuente: Ley de Portabilidad Financiera / CMF Educa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber cuanto puedes **recuperar?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

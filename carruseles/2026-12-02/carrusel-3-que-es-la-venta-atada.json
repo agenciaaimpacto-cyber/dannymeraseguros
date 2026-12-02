@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHO DEL CONSUMIDOR",
+      "text": "La ley tiene un nombre para obligarte a comprar un seguro junto a un credito: **venta atada**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El articulo 17 H de la Ley 19.496",
+        "**prohibe condicionarte** a eso."
+      ],
+      "sub": "Nadie puede exigirte un seguro conexo a tu credito como requisito para darte otra cosa."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "En tu credito, el seguro de desgravamen",
+        "**puede ser legal** - pero la aseguradora no."
+      ],
+      "sub": "La ley te deja elegir una compania distinta a la que te ofrecieron."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N 20.555",
+      "text": "Incorporo el articulo 17 H: **prohibe** la venta atada de productos financieros",
+      "source": "Fuente: Biblioteca del Congreso Nacional"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres revisar **tu caso?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
