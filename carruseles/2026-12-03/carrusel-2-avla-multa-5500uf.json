@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La Corte Suprema confirmo una multa de **5.500 UF** a una aseguradora por no pagar cuando correspondia"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "AVLA se nego a pagar",
+        "**un seguro de garantia.**"
+      ],
+      "sub": "El tipo de poliza que obliga a pagar de inmediato, sin excusas."
+    },
+    {
+      "type": "stat",
+      "number": "5.500",
+      "unit": "UF",
+      "text": "es la multa que la CMF le aplico, y que la Corte Suprema **confirmo completa**"
+    },
+    {
+      "type": "proof",
+      "tag": "ROL N 50.391-2026",
+      "text": "La aseguradora **no puede decidir por su cuenta** si le conviene pagar o no",
+      "source": "Fuente: Diario Constitucional, 16 nov 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Tu seguro de desgravamen funciona **igual.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

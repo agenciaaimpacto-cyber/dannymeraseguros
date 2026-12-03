@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Tienes derecho a cambiar tu seguro de desgravamen desde **2020** — pero casi nadie te lo dice"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley que te da ese derecho",
+        "**ya existe hace anos.**"
+      ],
+      "sub": "El banco o la casa comercial no tiene obligacion de avisartelo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es un beneficio nuevo",
+        "**ni un tramite especial.**"
+      ],
+      "sub": "Es tu derecho, solo que rara vez alguien te lo explica."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N 21.236",
+      "text": "Puedes **portar** tu seguro de desgravamen a otra compania cuando quieras",
+      "source": "Fuente: Ley de Portabilidad Financiera / CMF Educa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber cuanto puedes **recuperar?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

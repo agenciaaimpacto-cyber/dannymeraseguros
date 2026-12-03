@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHOS DEL CONSUMIDOR",
+      "text": "Una aseguradora **no puede** simplemente decidir no pagarte"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si una poliza compromete un pago",
+        "**esa obligacion no es opcional.**"
+      ],
+      "sub": "No importa si a la compania le conviene o no."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Lo mismo aplica a la prima",
+        "**que no usaste de tu seguro.**"
+      ],
+      "sub": "Si te cambias a uno mas barato, te corresponde que te la devuelvan."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF",
+      "text": "El regulador **fiscaliza y sanciona** a la aseguradora que no cumple",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "No sabes si tu seguro **te debe algo?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
