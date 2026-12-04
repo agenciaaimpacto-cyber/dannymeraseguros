@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La CMF quiere que **todas** las aseguradoras reserven lo mismo que le exigio a AVLA"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El 20 de noviembre",
+        "**abrio una nueva consulta.**"
+      ],
+      "sub": "Propone modificar la norma que regula las reservas de siniestros."
+    },
+    {
+      "type": "stat",
+      "number": "3",
+      "unit": "SEMANAS",
+      "text": "dura esta segunda consulta publica sobre la **Norma N 306**"
+    },
+    {
+      "type": "proof",
+      "tag": "NCG N 306",
+      "text": "Las aseguradoras deberan reservar el **monto total reclamado**, no una parte",
+      "source": "Fuente: Comision para el Mercado Financiero, 20 nov 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Tu seguro de desgravamen funciona **con la misma logica.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

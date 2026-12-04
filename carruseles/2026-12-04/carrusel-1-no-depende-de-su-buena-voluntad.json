@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Que tu aseguradora tenga la plata lista para **devolverte** tu prima no depende de su buena voluntad"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es un favor",
+        "**ni un gesto de la compania.**"
+      ],
+      "sub": "Es una obligacion que el regulador les exige cumplir."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si te cambias de seguro",
+        "**de desgravamen,**"
+      ],
+      "sub": "la aseguradora anterior tiene que devolverte la prima que no usaste."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY N 21.236",
+      "text": "El derecho a **portar** tu seguro y recuperar lo que no usaste ya existe hace anos",
+      "source": "Fuente: Ley de Portabilidad Financiera / CMF Educa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber cuanto puedes **recuperar?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

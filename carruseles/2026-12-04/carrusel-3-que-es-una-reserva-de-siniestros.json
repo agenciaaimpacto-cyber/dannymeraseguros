@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHOS DEL CONSUMIDOR",
+      "text": "Que es una **reserva de siniestros**, y por que te deberia importar"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es la plata que la aseguradora",
+        "**tiene que tener guardada**"
+      ],
+      "sub": "para pagar los reclamos que todavia no resuelve."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si esa reserva es baja,",
+        "**pagarte se puede demorar**"
+      ],
+      "sub": "o la compania puede alegar que no tiene como cubrirlo."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF",
+      "text": "El regulador **fiscaliza cuanto reserva** cada aseguradora, no solo cuanto cobra",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "No sabes si tu seguro **te debe algo?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
