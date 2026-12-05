@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La CMF ahora exige que las aseguradoras **controlen el riesgo** cuando externalizan un servicio"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El 12 de agosto de 2026,",
+        "**publico la Norma N 573.**"
+      ],
+      "sub": "Regula como companias de seguros y reaseguros manejan a sus proveedores externos."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Call centers, gestion de siniestros,",
+        "**plataformas de atencion...**"
+      ],
+      "sub": "Si la aseguradora terceriza el servicio, de todas formas debe responder por el."
+    },
+    {
+      "type": "proof",
+      "tag": "NCG N 573",
+      "text": "La norma entra en vigencia el **11 de agosto de 2027**",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Da igual quien te atienda: **la aseguradora sigue respondiendo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

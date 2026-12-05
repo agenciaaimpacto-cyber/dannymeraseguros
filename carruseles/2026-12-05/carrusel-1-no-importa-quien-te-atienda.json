@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "No importa cuantos intermediarios haya en el camino: quien te debe tu plata es siempre **la aseguradora**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un corredor, un agente,",
+        "**un call center...**"
+      ],
+      "sub": "Pueden ayudarte a tramitarlo, pero no son quienes te deben la devolucion."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La compania que emitio tu poliza",
+        "**es la unica responsable.**"
+      ],
+      "sub": "Por ley, no puede delegar esa obligacion a nadie mas."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF",
+      "text": "El propio regulador exige que las aseguradoras **controlen** cada servicio que tercerizan",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto te deben** a ti?",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

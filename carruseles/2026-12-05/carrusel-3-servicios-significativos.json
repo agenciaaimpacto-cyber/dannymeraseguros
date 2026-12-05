@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "No todo servicio que una aseguradora terceriza **pesa igual** para el regulador"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CMF distingue entre servicios",
+        "**significativos y no significativos.**"
+      ],
+      "sub": "Mientras mas critico el servicio, mas control le exige a la aseguradora."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Para los servicios menores,",
+        "**el propio directorio puede eximirlos**"
+      ],
+      "sub": "de la politica completa de externalizacion."
+    },
+    {
+      "type": "proof",
+      "tag": "NCG N 573",
+      "text": "El objetivo: que tercerizar un servicio **no diluya la responsabilidad** de quien te vendio la poliza",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Tienes un seguro de desgravamen y **no sabes si te deben algo?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
