@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "La ley de portabilidad no es solo para personas: **tambien cubre a pequenas empresas**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley define quien es",
+        "**Cliente con derecho a portar.**"
+      ],
+      "sub": "Cualquiera que sea consumidor segun la Ley 19.496."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "O que sea",
+        "**micro o pequena empresa.**"
+      ],
+      "sub": "El derecho a cambiarte de seguro no se limita a un tipo de cliente."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "El derecho a la portabilidad financiera es **irrenunciable** para el cliente",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Tienes un credito con seguro de desgravamen atado?",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

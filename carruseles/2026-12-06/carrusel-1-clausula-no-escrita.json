@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Aunque ya hayas **firmado tu credito**, tu derecho a portar el seguro de desgravamen sigue siendo tuyo"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley lo llama",
+        "**derecho irrenunciable.**"
+      ],
+      "sub": "No depende de lo que diga el contrato que firmaste con el banco o la casa comercial."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Nace de la ley,",
+        "**no del papel que firmaste.**"
+      ],
+      "sub": "Por eso ninguna clausula del contrato puede quitartelo."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "La portabilidad **constituye un derecho** para el cliente",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
