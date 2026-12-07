@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "La ley protege tu cotizacion de AFP aunque a tu empleador no le convenga pagarla. **Tu seguro de desgravamen tiene la misma proteccion.**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una vez que la ley llama a algo",
+        "**previsional o un derecho tuyo,**"
+      ],
+      "sub": "su pago no queda a criterio de quien deberia pagarlo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La prima que no usaste",
+        "**no es un favor que te hacen.**"
+      ],
+      "sub": "Es una devolucion que la ley ya te reconoce, la pidas o no."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 20.448 Y LEY 21.236",
+      "text": "Tu derecho a portar el seguro de desgravamen **nace de la ley**, no de la buena voluntad de nadie",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

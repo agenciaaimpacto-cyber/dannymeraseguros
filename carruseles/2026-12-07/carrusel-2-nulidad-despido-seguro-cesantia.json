@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La Corte Suprema confirmo: no pagar el seguro de cesantia de un trabajador **puede anular su despido**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una empresa dejo de pagar esas",
+        "**cotizaciones durante una licencia medica.**"
+      ],
+      "sub": "La trabajadora fue despedida despues, sin que se las pusieran al dia."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La Corte dijo: esas cotizaciones",
+        "**son previsionales, igual que tu AFP.**"
+      ],
+      "sub": "Y activan la misma sancion del articulo 162 del Codigo del Trabajo."
+    },
+    {
+      "type": "proof",
+      "tag": "ROL N 5.557-2025",
+      "text": "El empleador queda obligado a seguir pagando el sueldo **hasta poner todo al dia**",
+      "source": "Fuente: Diario Constitucional"
+    },
+    {
+      "type": "cta",
+      "text": "Tu seguro de desgravamen tambien es un derecho que **no depende de la buena voluntad de nadie**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
