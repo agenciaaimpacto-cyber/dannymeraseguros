@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La CMF ajusto cuando vence el seguro obligatorio de **un auto nuevo**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Antes, la vigencia del SOAP",
+        "**podia no calzar bien** con el permiso de circulacion."
+      ],
+      "sub": "La CMF publico una circular para corregir justo eso."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ahora la poliza de un auto nuevo",
+        "**debe terminar junto con el permiso.**"
+      ],
+      "sub": "Sea el permiso definitivo, provisional o especial."
+    },
+    {
+      "type": "proof",
+      "tag": "CIRCULAR N 2.380",
+      "text": "La norma rige desde su publicacion, el **4 de diciembre de 2026**",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Tu seguro de desgravamen tambien tiene reglas claras sobre sus plazos **y tu derecho a cambiarlo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

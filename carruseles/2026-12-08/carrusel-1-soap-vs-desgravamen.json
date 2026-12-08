@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Tu auto tiene un seguro que la ley **no te deja elegir.** Tu credito tiene uno que si"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El SOAP de tu auto es obligatorio:",
+        "**no se compara ni se cambia.**"
+      ],
+      "sub": "Viene fijo, sin alternativa, mientras tengas el vehiculo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El seguro de desgravamen de tu credito",
+        "**es distinto: se puede portar.**"
+      ],
+      "sub": "Lo elige el banco por convenio, pero la ley te deja cambiarlo tu."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Puedes portar tu seguro de desgravamen a una compania **mas barata**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

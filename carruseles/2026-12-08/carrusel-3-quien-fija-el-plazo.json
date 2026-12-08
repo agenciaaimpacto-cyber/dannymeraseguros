@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Quien fija el plazo de tu seguro no es quien te lo vendio"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El plazo del SOAP de tu auto",
+        "**no lo decide la automotora.**"
+      ],
+      "sub": "Lo fija una norma de la CMF, igual para todos los autos nuevos."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu derecho a portar el seguro",
+        "**de desgravamen tampoco lo decide el banco.**"
+      ],
+      "sub": "Lo fija la ley de portabilidad financiera, no el convenio que firmo el banco con su aseguradora."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF - SUPERVISION",
+      "text": "La CMF es la misma entidad que fiscaliza **el plazo del SOAP y la portabilidad** de tu seguro de desgravamen",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "No necesitas convencer a nadie del banco. **Solo necesitas pedir tu devolucion.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
