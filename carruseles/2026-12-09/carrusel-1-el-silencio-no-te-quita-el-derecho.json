@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Si nadie te responde sobre tu seguro de desgravamen, **el silencio no te quita el derecho**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pedir portar tu seguro",
+        "**no depende de que te contesten rapido.**"
+      ],
+      "sub": "El banco o la aseguradora pueden demorarse, pero eso no anula tu solicitud."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley le pone un plazo",
+        "**al silencio, no a tu derecho.**"
+      ],
+      "sub": "Mientras tu no te retractes, tu solicitud sigue viva."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Tu derecho a portar el seguro de desgravamen **no depende de la buena voluntad de nadie**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

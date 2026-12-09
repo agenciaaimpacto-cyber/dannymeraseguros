@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La ley de portabilidad dice **cuanto dura viva tu solicitud**, aunque nadie te responda"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El Articulo 6 de la Ley 21.236",
+        "**se llama \"Vigencia de la solicitud\".**"
+      ],
+      "sub": "No es un detalle menor: fija un plazo exacto."
+    },
+    {
+      "type": "stat",
+      "number": "30",
+      "unit": "dias habiles",
+      "text": "es el tiempo que sigue vigente tu solicitud **sin que te retractes tu**"
+    },
+    {
+      "type": "proof",
+      "tag": "ARTICULO 6, LEY 21.236",
+      "text": "El plazo corre desde tu ultima comunicacion **sin respuesta del proveedor**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "No necesitas que te autoricen rapido. **Necesitas pedirlo.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

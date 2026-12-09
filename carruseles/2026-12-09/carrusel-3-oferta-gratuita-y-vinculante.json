@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHOS DEL CONSUMIDOR",
+      "text": "Si te responden con una oferta de portabilidad, **esa oferta no te puede costar nada**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El Articulo 7 de la Ley 21.236",
+        "**obliga a que la oferta sea gratuita.**"
+      ],
+      "sub": "Emitirla no puede generarte ningun cobro."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Y no es una sugerencia:",
+        "**la ley la define como vinculante.**"
+      ],
+      "sub": "Una vez que te la presentan por escrito, no es solo un dato informativo."
+    },
+    {
+      "type": "proof",
+      "tag": "ARTICULO 7, LEY 21.236",
+      "text": "La oferta debe ser **por escrito, gratuita y vinculante**",
+      "source": "Fuente: CMF Educa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres revisar tu caso **sin compromiso?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
