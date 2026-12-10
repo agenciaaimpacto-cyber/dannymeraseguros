@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "El seguro de desgravamen de tu credito **no lo elegiste tu**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Lo elige el banco o la casa comercial",
+        "**por convenio con una aseguradora.**"
+      ],
+      "sub": "No necesariamente la mas barata, ni la mejor para ti."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero la ley te da la opcion",
+        "**de cambiarte a otra.**"
+      ],
+      "sub": "Y de recuperar lo que no has usado de la prima."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Portar tu seguro de desgravamen es **un derecho tuyo**, no un favor de nadie",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

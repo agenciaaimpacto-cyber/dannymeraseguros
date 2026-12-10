@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHOS DEL CONSUMIDOR",
+      "text": "Si tu siniestro se demora, la aseguradora **tiene que avisarle a la CMF**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CMF modifico la Circular N 2.110",
+        "**sobre prorrogas de liquidacion de siniestros.**"
+      ],
+      "sub": "Cuando una aseguradora se demora en cerrar un caso, debe reportarlo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El cambio no inventa la obligacion,",
+        "**la hace mas facil de cumplir y de fiscalizar.**"
+      ],
+      "sub": "Ahora el reporte puede hacerse de forma masiva, no caso por caso."
+    },
+    {
+      "type": "proof",
+      "tag": "CIRCULAR N 2.377",
+      "text": "Una demora en tu siniestro **no queda sin registro** frente al regulador",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Tu seguro de desgravamen tambien tiene plazos **que se pueden fiscalizar.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

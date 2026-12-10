@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "Ahora puedes revisar **en linea** cuanto vende y cuanto gana cada aseguradora en Chile"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CMF sumo a su plataforma BEST+",
+        "**las cifras de todo el mercado asegurador.**"
+      ],
+      "sub": "Prima, resultados e inversiones, compania por compania."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es solo para analistas:",
+        "**cualquiera puede entrar y mirarlo.**"
+      ],
+      "sub": "Incluye un visualizador para explorar los datos sin descargar nada."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF",
+      "text": "Las nuevas series se publicaron el **29 de octubre de 2026**, con datos por compania y trimestre",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Antes de cambiar tu seguro de desgravamen, **revisa quien te lo ofrece.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te ayudo a revisarlo sin costo."
+    }
+  ]
+}
