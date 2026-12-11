@@ -1,0 +1,38 @@
+{
+  "slides": [
+    {
+      "type": "stat",
+      "number": "160",
+      "unit": "millones USD/ano",
+      "text": "es lo que mueve el seguro de desgravamen de creditos de consumo **para la banca chilena**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ese dato lo confirmo el propio Ministerio",
+        "**de Hacienda, antes de reformar el mercado de capitales.**"
+      ],
+      "sub": "Y por eso la banca presiono para que la licitacion obligatoria no quedara en la reforma."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ese seguro casi siempre se asigna",
+        "**a una compania relacionada al banco.**"
+      ],
+      "sub": "No porque sea la mas barata, sino porque es la que tiene el convenio."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 20.448",
+      "text": "Tu no tienes que esperar a que una ley nueva te obligue a competir: **ya puedes elegir tu**",
+      "source": "Fuente: La Tercera Pulso"
+    },
+    {
+      "type": "cta",
+      "text": "Revisemos cuanto puedes **recuperar del tuyo.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

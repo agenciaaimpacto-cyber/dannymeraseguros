@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "CONGRESO",
+      "text": "La reforma al mercado de capitales **avanza en el Senado**, pero deja algo fuera"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La Comision de Hacienda del Senado",
+        "**aprobo en general el proyecto MK4**"
+      ],
+      "sub": "1 de diciembre de 2026. Ahora sigue la votacion en particular."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero la licitacion obligatoria del seguro",
+        "**de desgravamen no quedo incluida.**"
+      ],
+      "sub": "Hacienda la descarto antes de ingresar el proyecto, por resistencia de la banca."
+    },
+    {
+      "type": "proof",
+      "tag": "BOLETIN 18.643-05",
+      "text": "Si el Estado no te lo va a facilitar por ley nueva, **el derecho que ya tienes sigue intacto**",
+      "source": "Fuente: Pauta"
+    },
+    {
+      "type": "cta",
+      "text": "No esperes a que termine la reforma: **portate hoy.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "No necesitas que el Congreso apruebe nada **para cambiar tu seguro de desgravamen**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El derecho a portarte a un seguro",
+        "**mas barato ya existe, desde hace anos.**"
+      ],
+      "sub": "Lo da la Ley 20.448 y la Ley 21.236 de portabilidad financiera."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No depende de una reforma que siga",
+        "**avanzando en el Senado.**"
+      ],
+      "sub": "Ese tramite puede demorar meses. Tu derecho no espera."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "El derecho a portar tu seguro de desgravamen **ya es tuyo hoy**, no una promesa a futuro",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
