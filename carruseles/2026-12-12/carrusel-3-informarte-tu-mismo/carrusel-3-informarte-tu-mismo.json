@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DATO UTIL",
+      "text": "Si recien empezaste a pagar tu credito, tu seguro de desgravamen **puede valer mas de lo que crees**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Mientras menos cuotas lleves pagadas,",
+        "**menos prima contratada se ha consumido.**"
+      ],
+      "sub": "Eso es justo lo que todavia se puede reclamar como devolucion."
+    },
+    {
+      "type": "stat",
+      "number": "100%",
+      "unit": "de tu derecho",
+      "text": "a revisar la devolucion aplica **desde la primera cuota**, no solo al final del credito"
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 20.448 Y LEY 21.236",
+      "text": "El derecho a portar y a pedir la prima no usada **no depende de cuanto llevas pagando**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

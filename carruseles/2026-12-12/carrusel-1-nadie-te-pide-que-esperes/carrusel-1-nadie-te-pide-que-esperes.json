@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Recien le van a pedir a las aseguradoras que reporten **como te explican tu seguro**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Esa norma todavia esta en consulta",
+        "**y recien entraria en vigencia en 2028.**"
+      ],
+      "sub": "Tu derecho a portar tu seguro de desgravamen ya existe desde el 2020."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No necesitas que la CMF termine",
+        "**de regular como te educan.**"
+      ],
+      "sub": "Puedes informarte y pedir el cambio hoy mismo."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "El derecho a portar tu seguro de desgravamen **ya es tuyo, sin esperar ninguna norma nueva**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber **cuanto puedes recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "La CMF va a obligar a las aseguradoras a reportar **como educan a sus clientes**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La propuesta suma por primera vez",
+        "**a las companias de seguros** a ese reporte."
+      ],
+      "sub": "Antes la exigencia recaia sobre todo en bancos y otras entidades."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CMF dice que el formato actual",
+        "**es dificil de procesar y comparar.**"
+      ],
+      "sub": "Por eso propone un reporte anual estandarizado para toda la industria."
+    },
+    {
+      "type": "proof",
+      "tag": "CMF",
+      "text": "La consulta publica se abrio el **26 de noviembre de 2026**, por cuatro semanas",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Mientras la norma avanza, **informate tu mismo.**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te ayudo a revisar tu caso sin costo."
+    }
+  ]
+}
