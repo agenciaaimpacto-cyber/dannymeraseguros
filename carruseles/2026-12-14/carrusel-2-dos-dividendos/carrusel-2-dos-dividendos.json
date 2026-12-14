@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "NOTICIA DEL RUBRO",
+      "text": "Desde este ano, tu credito hipotecario tiene que mostrarte **el seguro aparte del dividendo**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El nuevo reglamento del Ministerio de Economia",
+        "**obliga a mostrar dos dividendos.**"
+      ],
+      "sub": "Uno con seguros, otro sin ellos. Mismo credito, dos numeros distintos."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Se llama Hoja de Simulacion",
+        "**y reemplaza la antigua Hoja Resumen.**"
+      ],
+      "sub": "Decreto N49, publicado en el Diario Oficial el 27 de febrero de 2026."
+    },
+    {
+      "type": "proof",
+      "tag": "DECRETO N49, 2026",
+      "text": "Este reglamento aplica a creditos **hipotecarios**, no a los de consumo o casas comerciales",
+      "source": "Fuente: Diario Oficial / analisis legal Carey"
+    },
+    {
+      "type": "cta",
+      "text": "Si tu credito no es hipotecario, **tu seguro de desgravamen se puede portar hoy**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

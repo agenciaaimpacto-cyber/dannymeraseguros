@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Tu dividendo mezcla dos cosas: tu credito y un seguro **que no elegiste tu**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El banco o la casa comercial",
+        "**junta todo en un solo numero.**"
+      ],
+      "sub": "Asi es mas dificil notar cuanto pagas solo por el seguro de desgravamen."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero ese seguro",
+        "**se puede separar y cambiar.**"
+      ],
+      "sub": "La ley te da ese derecho desde hace anos, no depende de que el banco te avise."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Portar tu seguro de desgravamen a una compania mas barata **es tu derecho, no un favor**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres saber cuanto puedes **recuperar tu?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

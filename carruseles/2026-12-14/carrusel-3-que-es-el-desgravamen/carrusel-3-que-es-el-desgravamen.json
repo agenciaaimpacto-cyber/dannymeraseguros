@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DATO UTIL",
+      "text": "El seguro de desgravamen paga tu credito **si tu ya no puedes hacerlo**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Cubre fallecimiento e invalidez total,",
+        "**segun lo que diga tu poliza.**"
+      ],
+      "sub": "Asi tu familia no hereda la deuda del credito."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Viene atado por convenio entre el banco",
+        "**y una aseguradora especifica.**"
+      ],
+      "sub": "No necesariamente la mas barata ni la mejor para ti."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 20.448 Y LEY 21.236",
+      "text": "No tienes que quedarte con el seguro que viene con tu credito: **puedes cambiarte a uno mas barato**",
+      "source": "Fuente: CMF Educa / Biblioteca del Congreso Nacional"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres revisar **tu poliza actual?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}
