@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "Revisar tu seguro de desgravamen **nunca te cuesta nada primero**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es un prestamo",
+        "**ni un adelanto de dinero.**"
+      ],
+      "sub": "Es revisar si te deben devolver una prima que ya pagaste y no usaste."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si alguien te pide plata",
+        "**antes de ayudarte, no es portabilidad.**"
+      ],
+      "sub": "Es la senal contraria a un tramite real."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Portar tu seguro de desgravamen a una compania mas barata **es un derecho, no un servicio que se cobra por adelantado**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres revisar tu caso **sin pagar nada primero?**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

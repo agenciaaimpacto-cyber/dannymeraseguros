@@ -1,0 +1,38 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "CMF",
+      "text": "La CMF denuncio a 14 plataformas de credito **por amenazas y cobros falsos**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "12 aplicaciones cobraban",
+        "**con tecnicas de extorsion.**"
+      ],
+      "sub": "Entre ellas Inca Money, Dinero Ahora y PlataPro, segun la CMF."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "2 sitios web pedian plata",
+        "**antes de entregar el credito.**"
+      ],
+      "sub": "Uno de ellos usaba un nombre parecido al de una entidad real."
+    },
+    {
+      "type": "stat",
+      "number": "14",
+      "unit": "entidades",
+      "text": "fueron denunciadas por la CMF ante el **Ministerio Publico**, el 11 de diciembre de 2026",
+      "source": "Fuente: CMF Chile"
+    },
+    {
+      "type": "cta",
+      "text": "Antes de dar tus datos, **verifica quien te escribe**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."
+    }
+  ]
+}

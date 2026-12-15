@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DERECHOS DEL CONSUMIDOR",
+      "text": "La CMF tiene una herramienta **gratis para revisar quien te contacta**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Se llama Alertas Ciudadanas",
+        "**y esta en el sitio de la CMF.**"
+      ],
+      "sub": "Ahi puedes revisar si una empresa de creditos o seguros esta fiscalizada."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si te piden plata antes",
+        "**o te presionan con urgencia,**"
+      ],
+      "sub": "no es un tramite real, sea de un credito o de un seguro."
+    },
+    {
+      "type": "proof",
+      "tag": "REGLA SIMPLE",
+      "text": "Un tramite real **nunca te cobra para devolverte tu propia plata**",
+      "source": "Fuente: CMF Chile, Alertas Ciudadanas"
+    },
+    {
+      "type": "cta",
+      "text": "Si tienes dudas de una oferta, **preguntame primero**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
