@@ -2,3 +2,8 @@
 .DS_Store
 Contenido Carrusel/
 scripts/*.log
+
+# videos/ — proyectos de video (HyperFrames/Remotion), carpetas de cache y trabajo intermedio
+videos/*/.hyperframes/
+videos/*/.thumbnails/
+videos/*/sfx-work/

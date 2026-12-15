@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0f3d3e;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 160px;
+      text-align: center;
+    }
+    .eyebrow {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #c9a227;
+      font-size: 28px;
+      margin-bottom: 28px;
+    }
+    .line {
+      font-family: "Archivo Black", sans-serif;
+      color: #f4f1e8;
+      font-size: 64px;
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+    }
+    .line .accent {
+      color: #c9a227;
+    }
+    .sub {
+      font-family: "Inter", sans-serif;
+      color: #f4f1e8;
+      opacity: 0.75;
+      font-size: 32px;
+      margin-top: 24px;
+    }
+    .check-badge {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 6px solid #c9a227;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .check-badge svg {
+      width: 64px;
+      height: 64px;
+    }
+  </style>
+  <div id="root" data-composition-id="proof" data-width="1080" data-height="1920">
+    <div id="p-beat1" class="clip beat" data-start="0" data-duration="3.2" data-track-index="0">
+      <div class="eyebrow">Caso real</div>
+      <div class="line" id="p-beat1-line" data-layout-allow-safe-zone><span data-var-text="nombreCaso">Camila</span> pagaba su<br />crédito hace 8 meses</div>
+      <div class="sub" id="p-beat1-sub" data-layout-allow-safe-zone>Casa comercial · 53 cuotas pendientes</div>
+    </div>
+
+    <div id="p-beat2" class="clip beat" data-start="3.2" data-duration="3.2" data-track-index="0">
+      <div class="line" id="p-beat2-line" data-layout-allow-safe-zone>Encontramos un<br /><span class="accent">excedente</span> en su seguro</div>
+    </div>
+
+    <div id="p-beat3" class="clip beat" data-start="6.4" data-duration="3.1" data-track-index="0">
+      <div class="check-badge" id="p-beat3-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12" />
+        </svg>
+      </div>
+      <div class="line" id="p-beat3-line" data-layout-allow-safe-zone>Devolución aprobada</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-beat1-line", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 0);
+    tl.fromTo("#p-beat1-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out" }, 0.3);
+
+    tl.fromTo("#p-beat2-line", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 3.2);
+
+    tl.fromTo("#p-beat3-badge", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }, 6.4);
+    tl.fromTo("#p-beat3-line", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out" }, 6.65);
+    window.__timelines["proof"] = tl;
+  </script>
+</template>

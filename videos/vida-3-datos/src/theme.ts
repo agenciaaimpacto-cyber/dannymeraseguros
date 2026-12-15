@@ -1,0 +1,15 @@
+export const theme = {
+  tealDark: "#0F3D3E",
+  teal: "#1B6B63",
+  gold: "#C9A227",
+  goldDeep: "#A6841E",
+  paper: "#FAFAF7",
+  paperDim: "#F1EEE4",
+  ink: "#16211E",
+  inkDim: "#5B6963",
+  line: "#DCE6E3",
+  whatsapp: "#25D366",
+  fontDisplay: "'Fraunces', serif",
+  fontBody: "'Inter', sans-serif",
+  fontMono: "'IBM Plex Mono', monospace",
+} as const;

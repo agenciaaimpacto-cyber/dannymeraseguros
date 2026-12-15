@@ -1,0 +1,72 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0f3d3e;
+    }
+    .payoff-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 70px;
+      text-align: center;
+    }
+    .payoff-label {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f4f1e8;
+      opacity: 0.7;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+    .payoff-amount {
+      font-family: "Archivo Black", sans-serif;
+      color: #c9a227;
+      font-size: 138px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .payoff-sub {
+      font-family: "Inter", sans-serif;
+      color: #f4f1e8;
+      font-size: 34px;
+      margin-top: 32px;
+    }
+  </style>
+  <div id="root" data-composition-id="payoff" data-width="1080" data-height="1920">
+    <div id="payoff-wrap" class="clip payoff-wrap" data-start="0" data-duration="4.5" data-track-index="0">
+      <div class="payoff-label" id="payoff-label">Devolución depositada</div>
+      <div class="payoff-amount" id="payoff-amount" data-layout-allow-overflow data-layout-allow-safe-zone>$0</div>
+      <div class="payoff-sub" id="payoff-sub">a la cuenta de <span data-var-text="nombreCaso">Camila</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#payoff-label", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out" }, 0);
+    tl.fromTo("#payoff-amount", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, 0.15);
+
+    const counter = { val: 0 };
+    tl.to(
+      counter,
+      {
+        val: 186631,
+        duration: 1.3,
+        ease: "power2.out",
+        onUpdate: () => {
+          const rounded = Math.round(counter.val);
+          document.getElementById("payoff-amount").textContent = "$" + rounded.toLocaleString("es-CL");
+        },
+      },
+      0.3,
+    );
+
+    tl.fromTo("#payoff-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.2, ease: "power4.out" }, 1.7);
+    window.__timelines["payoff"] = tl;
+  </script>
+</template>

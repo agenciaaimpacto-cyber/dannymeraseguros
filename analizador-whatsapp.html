@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Analizador de conversaciones — Danny Mera Seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  :root {
+    --teal-dark: #0F3D3E; --teal: #1B6B63; --teal-light: #E8F3F1;
+    --gold: #C9A227; --gold-deep: #A6841E; --paper: #FAFAF7; --paper-dim: #F1EEE4;
+    --ink: #16211E; --ink-dim: #5B6963; --line: #DCE6E3;
+    --red: #B5493A; --red-bg: #F7E9E6;
+    --green: #1B6B63; --green-bg: #E6EFEC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .serif { font-family: 'Fraunces', serif; }
+  a { color: inherit; }
+
+  header.site { background: var(--teal-dark); color: var(--paper); border-bottom: 1px solid rgba(250,250,247,0.1); }
+  .nav-row { display: flex; align-items: baseline; justify-content: space-between; padding: 18px 24px; max-width: 980px; margin: 0 auto; gap: 16px; flex-wrap: wrap; }
+  .brand { font-family: 'Fraunces', serif; font-weight: 600; font-size: 19px; white-space: nowrap; }
+  .brand span { color: var(--gold); }
+  .back-link { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(250,250,247,0.6); text-decoration: none; }
+  .back-link:hover { color: var(--gold); }
+
+  main { max-width: 860px; margin: 0 auto; padding: 0 24px 100px; }
+
+  .page-head { padding: 44px 0 30px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); display: block; margin-bottom: 14px; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(28px, 4vw, 38px); color: var(--teal-dark); margin-bottom: 8px; letter-spacing: -0.01em; }
+  .dek { font-size: 16px; color: var(--ink-dim); max-width: 46ch; }
+
+  .privacy-note {
+    display: flex; gap: 12px; align-items: flex-start;
+    border-left: 3px solid var(--gold); background: var(--paper-dim);
+    padding: 14px 18px; margin-bottom: 36px;
+    font-size: 13px; color: var(--ink-dim);
+  }
+  .privacy-note b { color: var(--teal-dark); }
+
+  /* ---- step blocks ---- */
+  .step { margin-bottom: 40px; }
+  .step-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; }
+  .step-num { font-family: 'Fraunces', serif; font-weight: 600; font-size: 14px; color: var(--gold-deep); border: 1px solid var(--gold); border-radius: 50%; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 19px; color: var(--teal-dark); }
+
+  #dropzone {
+    border: 1.5px dashed var(--line); border-radius: 4px; padding: 40px 20px;
+    text-align: center; cursor: pointer; transition: border-color .18s ease, background .18s ease, transform .18s ease;
+    background: #fff;
+  }
+  #dropzone:hover, #dropzone.drag { border-color: var(--gold); background: var(--paper-dim); transform: translateY(-1px); }
+  #dropzone .icon { font-family: 'Fraunces', serif; font-size: 28px; color: var(--teal); margin-bottom: 10px; }
+  #dropzone .hint { font-size: 12.5px; color: var(--ink-dim); margin-top: 6px; }
+  #file-input { display: none; }
+
+  #file-list { margin-top: 14px; display: flex; flex-direction: column; }
+  .file-row { display: flex; justify-content: space-between; align-items: center; font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; padding: 9px 2px; border-bottom: 1px solid var(--line); }
+  .file-row .rm { cursor: pointer; color: var(--red); opacity: .65; }
+  .file-row .rm:hover { opacity: 1; }
+
+  label.field-label { display:block; font-family:'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-dim); margin-bottom: 7px; }
+  select, input[type=number] {
+    background: #fff; border: 1px solid var(--line); color: var(--ink);
+    padding: 8px 10px; border-radius: 4px; font-family: 'Inter', sans-serif; font-size: 13.5px;
+  }
+  input[type=number] { width: 90px; }
+  .row { display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-end; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--paper); background: var(--teal-dark); border: 1px solid var(--teal-dark);
+    padding: 11px 20px; border-radius: 3px; cursor: pointer; font-weight: 600; transition: background .15s ease, transform .1s ease;
+  }
+  .btn:hover { background: var(--teal); }
+  .btn:active { transform: scale(.98); }
+  .btn:disabled { opacity: .4; cursor: not-allowed; }
+  .btn.gold { background: var(--gold); border-color: var(--gold); color: var(--teal-dark); }
+  .btn.gold:hover { background: var(--gold-deep); border-color: var(--gold-deep); }
+  .btn.ghost { background: none; color: var(--teal-dark); border-color: var(--line); }
+  .btn.ghost:hover { background: var(--paper-dim); border-color: var(--ink-dim); }
+
+  #analyze-bar { display:flex; gap: 14px; align-items:center; margin-top: 20px; }
+  #status-msg { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--red); }
+
+  .who-row { display:flex; align-items:center; gap: 10px; font-size: 13.5px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .who-row:last-child { border-bottom: 0; }
+  .who-row input { width: 16px; height: 16px; accent-color: var(--teal); }
+  .who-row .count { color: var(--ink-dim); font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; }
+
+  /* ---- dossier (the generated report) ---- */
+  #dashboard { display: none; opacity: 0; }
+  .dossier {
+    background: #fff; border: 1px solid var(--line); border-radius: 6px;
+    padding: clamp(24px, 4vw, 44px); position: relative; margin-top: 8px;
+  }
+  .dossier-head { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--teal-dark); padding-bottom: 18px; margin-bottom: 28px; gap: 16px; flex-wrap: wrap; }
+  .dossier-head h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 22px; color: var(--teal-dark); }
+  .dossier-stamp { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--ink-dim); text-align: right; line-height: 1.6; }
+  .dossier-stamp b { color: var(--teal-dark); }
+
+  /* hero + ledger stat strip (no identical card grid) */
+  .stat-strip { display: flex; gap: clamp(20px, 4vw, 48px); flex-wrap: wrap; align-items: flex-end; padding-bottom: 28px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+  .kpi { }
+  .kpi:nth-child(1) { flex: 1 1 220px; }
+  .kpi:nth-child(1) .num { font-size: clamp(44px, 7vw, 64px); color: var(--teal-dark); }
+  .kpi:nth-child(n+2) { flex: 0 0 auto; }
+  .kpi:nth-child(n+2) .num { font-size: 26px; color: var(--ink); }
+  .kpi .num { font-family: 'Fraunces', serif; font-weight: 600; line-height: 1; letter-spacing: -0.01em; }
+  .kpi .lbl { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-dim); margin-top: 8px; max-width: 18ch; }
+  .kpi.alert .num { color: var(--red); }
+
+  h3.section-label { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-dim); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+
+  .bar-row { display: flex; align-items: center; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--paper-dim); font-size: 13.5px; }
+  .bar-label { width: 230px; flex-shrink: 0; color: var(--ink); }
+  .bar-track { flex: 1; background: var(--paper-dim); height: 10px; position: relative; overflow: hidden; }
+  .bar-fill { position: absolute; inset: 0; transform: scaleX(0); transform-origin: left; background: var(--teal); }
+  .bar-fill.perdido { background: var(--red); }
+  .bar-fill.cerrado { background: var(--gold); }
+  .bar-count { width: 76px; text-align: right; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-dim); flex-shrink: 0; }
+
+  .objections-block { margin-top: 36px; margin-bottom: 8px; }
+  .keyword-tags { display: flex; flex-direction: column; }
+  .kw-tag { display: flex; justify-content: space-between; font-size: 13.5px; padding: 8px 0; border-bottom: 1px solid var(--paper-dim); }
+  .kw-tag::before { content: "“"; color: var(--gold-deep); margin-right: 2px; }
+  .kw-tag .cnt { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-dim); flex-shrink: 0; margin-left: 12px; }
+
+  #report-actions { display: flex; gap: 12px; margin: 36px 0 44px; }
+
+  /* case files */
+  .case-list-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+  .conv-card { border-bottom: 1px solid var(--line); }
+  .conv-card:first-of-type { border-top: 1px solid var(--line); }
+  .conv-head { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; cursor: pointer; gap: 16px; }
+  .conv-head:hover .conv-title { color: var(--teal); }
+  .conv-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 15.5px; transition: color .15s ease; }
+  .conv-meta { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--ink-dim); margin-top: 4px; }
+  .conv-head-right { display: flex; align-items: center; gap: 14px; }
+  .outcome-badge { font-family: 'IBM Plex Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .04em; padding: 5px 10px; border-radius: 3px; white-space: nowrap; }
+  .outcome-cerrado { background: var(--green-bg); color: var(--teal-dark); }
+  .outcome-perdido_docs { background: var(--red-bg); color: var(--red); }
+  .outcome-perdido_objecion { background: var(--red-bg); color: var(--red); }
+  .outcome-perdido_silencio { background: var(--paper-dim); color: var(--ink-dim); }
+  .outcome-en_curso { background: #FBF3DE; color: var(--gold-deep); }
+  .outcome-sin_calificar { background: var(--paper-dim); color: var(--ink-dim); }
+  .chev { color: var(--ink-dim); font-size: 12px; transition: transform .25s cubic-bezier(.16,1,.3,1); flex-shrink: 0; }
+  .conv-card.open .chev { transform: rotate(90deg); }
+
+  .conv-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.16,1,.3,1); }
+  .conv-card.open .conv-body { grid-template-rows: 1fr; }
+  .conv-body-inner { overflow: hidden; }
+  .conv-body .stat-line { font-size: 12.5px; margin: 2px 0 12px; color: var(--ink-dim); padding-bottom: 18px; }
+  .conv-body .stat-line b { color: var(--ink); font-weight: 600; }
+  .conv-body .events { display: flex; flex-direction: column; gap: 7px; padding-bottom: 18px; }
+  .evt { font-size: 12.5px; border-left: 2px solid var(--gold); padding: 2px 0 2px 12px; color: var(--ink-dim); }
+  .evt.warn { border-left-color: var(--red); color: var(--ink); }
+
+  footer.page-footer { max-width: 860px; margin: 0 auto; padding: 0 24px 50px; }
+  footer.page-footer a { color: var(--ink-dim); font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-decoration: none; }
+  footer.page-footer a:hover { color: var(--teal); }
+
+  @media (max-width: 560px) {
+    .bar-label { width: 140px; font-size: 12.5px; }
+    .stat-strip { gap: 24px; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    header.site, .step, .privacy-note, #report-actions, footer.page-footer { display: none !important; }
+    .dossier { border: none; padding: 0; }
+    .conv-card .conv-body { display: block !important; grid-template-rows: none; }
+    .conv-body-inner { overflow: visible !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-row">
+    <div class="brand">Danny Mera <span>Seguros</span></div>
+    <a class="back-link" href="sobre-mi.html">&larr; volver al sitio</a>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <span class="eyebrow">Herramienta interna · no indexada</span>
+    <h1>Analizador de conversaciones</h1>
+    <p class="dek">Sube las conversaciones de WhatsApp de tus leads y obtén un informe de dónde se caen, por qué, y qué tan rápido respondes.</p>
+  </div>
+
+  <div class="privacy-note">
+    <span>🔒</span>
+    <span><b>Todo se procesa en tu navegador.</b> Los archivos que subas no se envían a ningún servidor ni se guardan fuera de este computador — el análisis ocurre localmente con JavaScript.</span>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><span class="step-title">Sube tus conversaciones</span></div>
+    <p class="dek" style="font-size:13.5px; margin-bottom:16px; color:var(--ink-dim);">
+      En WhatsApp: abre el chat → menú (⋮) → Más → Exportar chat → "Sin archivos multimedia". Eso genera un .txt.
+      Si tu teléfono te da un .zip, ábrelo primero y sube el .txt que contiene. Puedes subir varias a la vez para un informe agregado.
+    </p>
+
+    <div id="dropzone">
+      <div class="icon">✦</div>
+      <div>Arrastra aquí uno o varios archivos .txt exportados de WhatsApp</div>
+      <div class="hint">o haz clic para elegir archivos</div>
+      <input type="file" id="file-input" accept=".txt" multiple>
+    </div>
+
+    <div id="file-list"></div>
+
+    <div id="analyze-bar" style="display:none;">
+      <button class="btn gold" id="btn-analyze">Analizar conversaciones</button>
+      <span id="status-msg"></span>
+    </div>
+  </div>
+
+  <div class="step" id="who-panel" style="display:none;">
+    <div class="step-head"><span class="step-num">2</span><span class="step-title">¿Quién eres tú en estas conversaciones?</span></div>
+    <p class="dek" style="font-size:13.5px; margin-bottom:14px; color:var(--ink-dim);">Detectamos estos remitentes. Marca cuál nombre corresponde a ti (puede repetirse en varios archivos).</p>
+    <div id="who-list"></div>
+    <div class="row" style="margin-top:20px;">
+      <div>
+        <label class="field-label">Días sin respuesta para considerar "perdida"</label>
+        <input type="number" id="ghost-days" min="1" max="30" value="3">
+      </div>
+      <button class="btn" id="btn-run">Generar informe</button>
+    </div>
+  </div>
+
+  <div id="dashboard">
+    <div class="dossier">
+      <div class="dossier-head">
+        <h2>Informe de conversaciones</h2>
+        <div class="dossier-stamp" id="dossier-stamp"></div>
+      </div>
+
+      <div class="stat-strip" id="kpi-grid"></div>
+
+      <h3 class="section-label">Resultado de las conversaciones</h3>
+      <div id="outcome-bars"></div>
+
+      <div class="objections-block">
+        <h3 class="section-label">Frases de objeción más frecuentes</h3>
+        <div class="keyword-tags" id="objection-tags"></div>
+      </div>
+
+      <div id="report-actions">
+        <button class="btn ghost" id="btn-download">Descargar informe (.txt)</button>
+        <button class="btn ghost" id="btn-print">Imprimir / Guardar como PDF</button>
+      </div>
+
+      <div class="case-list-head">
+        <h3 class="section-label" style="border:0; margin:0; padding:0;">Detalle por conversación</h3>
+      </div>
+      <div id="conv-list"></div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="page-footer">
+  <a href="sobre-mi.html">&larr; Volver al sitio</a>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  // ---------- state ----------
+  var uploadedFiles = []; // {name, text}
+  var parsedFiles = [];   // {name, messages:[{date, from, text}], senders:Set}
+  var report = null;
+
+  // ---------- keyword dictionaries (normalized, no accents, lowercase) ----------
+  var DOC_KEYWORDS = [
+    "carnet", "cedula", "poliza", "resumen del credito", "resumen crediticio",
+    "numero de operacion", "n de operacion", "envia tu", "enviame tu", "envíame", "mandame tu",
+    "foto de tu", "documentos"
+  ];
+  var CIERRE_KEYWORDS = [
+    "listo", "dale", "de acuerdo", "confirmado", "ya envie", "ya lo envie", "aqui esta",
+    "aca esta", "perfecto gracias", "muchas gracias por todo", "quedo atento a la devolucion",
+    "cuando me llega", "hecho", "ok gracias", "genial gracias", "eso era todo"
+  ];
+  var OBJECION_KEYWORDS = [
+    "no me interesa", "ya no", "no puedo", "no tengo tiempo", "mucho papeleo",
+    "no confio", "es estafa", "no es real", "muy caro", "lo pensare", "lo pienso",
+    "despues te escribo", "luego te aviso", "luego hablamos", "no gracias", "no quiero",
+    "es seguro esto", "como se que no es"
+  ];
+
+  function normalize(s) {
+    return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  }
+  function matchAny(normText, list) {
+    for (var i = 0; i < list.length; i++) if (normText.indexOf(list[i]) !== -1) return list[i];
+    return null;
+  }
+
+  // ---------- parsing ----------
+  // Handles Android "12/08/26, 14:35 - Name: msg" and iOS "[12/08/26, 14:35:02] Name: msg"
+  var LINE_RE = /^[‎‏]?\[?(\d{1,2}\/\d{1,2}\/\d{2,4}),?\s(\d{1,2}:\d{2}(?::\d{2})?(?:\s?[ap]\.?m\.?)?)\]?\s?-?\s?([^:]{1,60}):\s([\s\S]*)$/i;
+
+  function parseDate(dateStr, timeStr) {
+    var dparts = dateStr.split("/").map(function (n) { return parseInt(n, 10); });
+    var day = dparts[0], month = dparts[1] - 1, year = dparts[2];
+    if (year < 100) year += 2000;
+    var ampm = /([ap])\.?m\.?/i.exec(timeStr);
+    var tparts = timeStr.replace(/\s?[ap]\.?m\.?/i, "").split(":").map(function (n) { return parseInt(n, 10); });
+    var hour = tparts[0], min = tparts[1], sec = tparts[2] || 0;
+    if (ampm) {
+      var isPM = ampm[1].toLowerCase() === "p";
+      if (isPM && hour < 12) hour += 12;
+      if (!isPM && hour === 12) hour = 0;
+    }
+    return new Date(year, month, day, hour, min, sec);
+  }
+
+  function parseFile(name, text) {
+    var lines = text.split(/\r?\n/);
+    var messages = [];
+    var senders = {};
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i];
+      if (!line) continue;
+      var m = LINE_RE.exec(line);
+      if (m) {
+        var date = parseDate(m[1], m[2]);
+        var from = m[3].trim();
+        var text2 = m[4];
+        if (isNaN(date.getTime())) continue;
+        messages.push({ date: date, from: from, text: text2 });
+        senders[from] = (senders[from] || 0) + 1;
+      } else if (messages.length > 0) {
+        // continuation of previous multi-line message
+        messages[messages.length - 1].text += "\n" + line;
+      }
+    }
+    return { name: name, messages: messages, senders: senders };
+  }
+
+  // ---------- UI: file upload ----------
+  var dropzone = document.getElementById("dropzone");
+  var fileInput = document.getElementById("file-input");
+  var fileListEl = document.getElementById("file-list");
+  var analyzeBar = document.getElementById("analyze-bar");
+  var statusMsg = document.getElementById("status-msg");
+
+  dropzone.addEventListener("click", function () { fileInput.click(); });
+  dropzone.addEventListener("dragover", function (e) { e.preventDefault(); dropzone.classList.add("drag"); });
+  dropzone.addEventListener("dragleave", function () { dropzone.classList.remove("drag"); });
+  dropzone.addEventListener("drop", function (e) {
+    e.preventDefault();
+    dropzone.classList.remove("drag");
+    handleFiles(e.dataTransfer.files);
+  });
+  fileInput.addEventListener("change", function () { handleFiles(fileInput.files); });
+
+  function handleFiles(fileListObj) {
+    var files = Array.prototype.slice.call(fileListObj);
+    files = files.filter(function (f) { return /\.txt$/i.test(f.name); });
+    if (files.length === 0) {
+      statusMsg.textContent = "Ese archivo no parece un .txt exportado de WhatsApp.";
+      return;
+    }
+    var pending = files.length;
+    files.forEach(function (f) {
+      var reader = new FileReader();
+      reader.onload = function (e) {
+        uploadedFiles.push({ name: f.name, text: e.target.result });
+        renderFileList();
+        pending--;
+      };
+      reader.readAsText(f);
+    });
+  }
+
+  function renderFileList() {
+    fileListEl.innerHTML = "";
+    uploadedFiles.forEach(function (f, idx) {
+      var row = document.createElement("div");
+      row.className = "file-row";
+      row.innerHTML = "<span>" + escapeHtml(f.name) + "</span><span class='rm' data-idx='" + idx + "'>quitar ✕</span>";
+      fileListEl.appendChild(row);
+    });
+    fileListEl.querySelectorAll(".rm").forEach(function (el) {
+      el.addEventListener("click", function () {
+        uploadedFiles.splice(parseInt(el.dataset.idx, 10), 1);
+        renderFileList();
+      });
+    });
+    analyzeBar.style.display = uploadedFiles.length > 0 ? "flex" : "none";
+    statusMsg.textContent = "";
+  }
+
+  // ---------- step 2: parse + pick "yo" ----------
+  document.getElementById("btn-analyze").addEventListener("click", function () {
+    parsedFiles = uploadedFiles.map(function (f) { return parseFile(f.name, f.text); });
+    var totalMsgs = parsedFiles.reduce(function (s, f) { return s + f.messages.length; }, 0);
+    if (totalMsgs === 0) {
+      statusMsg.textContent = "No se pudo leer ningún mensaje. Revisa que sean archivos .txt de exportación de WhatsApp.";
+      return;
+    }
+    renderWhoPanel();
+    var whoPanel = document.getElementById("who-panel");
+    whoPanel.style.display = "block";
+    gsap.fromTo(whoPanel, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .4, ease: "power3.out" });
+    whoPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  function renderWhoPanel() {
+    // count sender frequency across all files
+    var freq = {};
+    var inAllFiles = {};
+    parsedFiles.forEach(function (f, idx) {
+      Object.keys(f.senders).forEach(function (name) {
+        freq[name] = (freq[name] || 0) + f.senders[name];
+        inAllFiles[name] = (inAllFiles[name] || 0) + 1;
+      });
+    });
+    var names = Object.keys(freq).sort(function (a, b) { return freq[b] - freq[a]; });
+    var guess = names.find(function (n) { return inAllFiles[n] === parsedFiles.length; }) || names[0];
+
+    var whoList = document.getElementById("who-list");
+    whoList.innerHTML = "";
+    names.forEach(function (name) {
+      var row = document.createElement("label");
+      row.className = "who-row";
+      var checked = name === guess ? "checked" : "";
+      row.innerHTML = '<input type="checkbox" class="who-check" value="' + escapeAttr(name) + '" ' + checked + '> ' +
+        escapeHtml(name) + ' <span class="count">(' + freq[name] + ' mensajes, en ' + inAllFiles[name] + '/' + parsedFiles.length + ' archivos)</span>';
+      whoList.appendChild(row);
+    });
+  }
+
+  function escapeHtml(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function escapeAttr(s) { return escapeHtml(s); }
+
+  // ---------- step 3: build report ----------
+  document.getElementById("btn-run").addEventListener("click", function () {
+    var yoNames = Array.prototype.slice.call(document.querySelectorAll(".who-check:checked")).map(function (el) { return el.value; });
+    if (yoNames.length === 0) { alert("Marca al menos un nombre como \"tú\"."); return; }
+    var ghostDays = parseFloat(document.getElementById("ghost-days").value) || 3;
+    report = buildReport(parsedFiles, yoNames, ghostDays);
+    renderDashboard(report);
+    var dash = document.getElementById("dashboard");
+    dash.style.display = "block";
+    dash.scrollIntoView({ behavior: "smooth", block: "start" });
+    animateDashboardReveal();
+  });
+
+  function buildReport(files, yoNames, ghostDays) {
+    var now = new Date();
+    var conversations = files.map(function (f) {
+      return analyzeConversation(f, yoNames, ghostDays, now);
+    }).filter(function (c) { return c.messages.length > 0; });
+
+    var outcomeCounts = {};
+    conversations.forEach(function (c) { outcomeCounts[c.outcome] = (outcomeCounts[c.outcome] || 0) + 1; });
+
+    var allResponseTimesYo = [];
+    conversations.forEach(function (c) { allResponseTimesYo = allResponseTimesYo.concat(c.responseTimesYo); });
+    var avgResponseYoMin = allResponseTimesYo.length ? (avg(allResponseTimesYo) / 60000) : null;
+
+    var docReqConvs = conversations.filter(function (c) { return c.docRequested; });
+    var diedAfterDocs = docReqConvs.filter(function (c) { return c.outcome === "perdido_docs"; });
+
+    var objectionTally = {};
+    conversations.forEach(function (c) {
+      c.objectionHits.forEach(function (kw) { objectionTally[kw] = (objectionTally[kw] || 0) + 1; });
+    });
+
+    return {
+      conversations: conversations,
+      outcomeCounts: outcomeCounts,
+      total: conversations.length,
+      avgResponseYoMin: avgResponseYoMin,
+      docReqCount: docReqConvs.length,
+      diedAfterDocsCount: diedAfterDocs.length,
+      objectionTally: objectionTally,
+      ghostDays: ghostDays
+    };
+  }
+
+  function avg(arr) { return arr.reduce(function (a, b) { return a + b; }, 0) / arr.length; }
+
+  var OUTCOME_LABELS = {
+    cerrado: "Cerrado / ganado",
+    perdido_docs: "Perdido — cortó al pedir documentos",
+    perdido_objecion: "Perdido — objeción",
+    perdido_silencio: "Perdido — dejó de responder",
+    en_curso: "En curso",
+    sin_calificar: "Se enfrió temprano (sin calificar)"
+  };
+
+  function analyzeConversation(file, yoNames, ghostDays, now) {
+    var msgs = file.messages.slice().sort(function (a, b) { return a.date - b.date; });
+    msgs.forEach(function (m) {
+      m.from2 = yoNames.indexOf(m.from) !== -1 ? "yo" : "cliente";
+      m.norm = normalize(m.text);
+    });
+
+    var responseTimesYo = [];
+    var responseTimesCliente = [];
+    var maxGap = 0;
+    for (var i = 1; i < msgs.length; i++) {
+      var gap = msgs[i].date - msgs[i - 1].date;
+      if (gap > maxGap) maxGap = gap;
+      if (gap < 2 * 24 * 3600000) { // ignore >2 days as "new session", not a real response time
+        if (msgs[i - 1].from2 === "cliente" && msgs[i].from2 === "yo") responseTimesYo.push(gap);
+        if (msgs[i - 1].from2 === "yo" && msgs[i].from2 === "cliente") responseTimesCliente.push(gap);
+      }
+    }
+
+    var docReqIdx = -1;
+    for (var j = 0; j < msgs.length; j++) {
+      if (msgs[j].from2 === "yo" && matchAny(msgs[j].norm, DOC_KEYWORDS)) { docReqIdx = j; break; }
+    }
+
+    var lastFew = msgs.slice(-6);
+    var closingHit = lastFew.some(function (m) { return matchAny(m.norm, CIERRE_KEYWORDS); });
+    var objectionHits = [];
+    msgs.forEach(function (m) {
+      if (m.from2 === "cliente") {
+        var hit = matchAny(m.norm, OBJECION_KEYWORDS);
+        if (hit) objectionHits.push(hit);
+      }
+    });
+    var objectionNearEnd = lastFew.some(function (m) { return m.from2 === "cliente" && matchAny(m.norm, OBJECION_KEYWORDS); });
+
+    var last = msgs[msgs.length - 1];
+    var daysSinceLast = (now - last.date) / 86400000;
+    var clienteMsgCount = msgs.filter(function (m) { return m.from2 === "cliente"; }).length;
+
+    var outcome;
+    var repliedAfterDocs = docReqIdx !== -1 && msgs.slice(docReqIdx + 1).some(function (m) { return m.from2 === "cliente"; });
+    if (daysSinceLast < ghostDays && !closingHit) {
+      outcome = "en_curso";
+    } else if (closingHit) {
+      outcome = "cerrado";
+    } else if (objectionNearEnd) {
+      outcome = "perdido_objecion";
+    } else if (docReqIdx !== -1 && !repliedAfterDocs) {
+      outcome = "perdido_docs";
+    } else if (docReqIdx === -1 && clienteMsgCount <= 3) {
+      outcome = "sin_calificar";
+    } else {
+      outcome = "perdido_silencio";
+    }
+
+    // notable events for the timeline
+    var events = [];
+    if (docReqIdx !== -1) {
+      events.push({ warn: false, text: "Se pidieron documentos (" + fmtDate(msgs[docReqIdx].date) + "): “" + truncate(msgs[docReqIdx].text, 90) + "”" });
+    }
+    objectionHits.slice(0, 3).forEach(function (kw) {
+      events.push({ warn: true, text: "Señal de objeción detectada: “" + kw + "”" });
+    });
+    if (maxGap > ghostDays * 24 * 3600000) {
+      events.push({ warn: true, text: "Mayor silencio en la conversación: " + fmtDuration(maxGap) });
+    }
+    events.push({ warn: false, text: "Último mensaje (" + (last.from2 === "yo" ? "tú" : "cliente") + ", " + fmtDate(last.date) + "): “" + truncate(last.text, 90) + "”" });
+
+    return {
+      name: file.name,
+      messages: msgs,
+      outcome: outcome,
+      docRequested: docReqIdx !== -1,
+      responseTimesYo: responseTimesYo,
+      responseTimesCliente: responseTimesCliente,
+      avgResponseYoMin: responseTimesYo.length ? avg(responseTimesYo) / 60000 : null,
+      avgResponseClienteMin: responseTimesCliente.length ? avg(responseTimesCliente) / 60000 : null,
+      maxGap: maxGap,
+      objectionHits: objectionHits,
+      firstDate: msgs[0].date,
+      lastDate: last.date,
+      totalMsgs: msgs.length,
+      yoMsgs: msgs.filter(function (m) { return m.from2 === "yo"; }).length,
+      clienteMsgs: clienteMsgCount,
+      events: events
+    };
+  }
+
+  function fmtDate(d) {
+    return d.toLocaleDateString("es-CL", { day: "2-digit", month: "2-digit", year: "numeric" }) + " " +
+      d.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit" });
+  }
+  function truncate(s, n) { s = s.replace(/\n/g, " "); return s.length > n ? s.slice(0, n) + "…" : s; }
+  function fmtDuration(ms) {
+    var days = ms / 86400000;
+    if (days >= 1) return days.toFixed(1) + " días";
+    var hours = ms / 3600000;
+    if (hours >= 1) return hours.toFixed(1) + " horas";
+    return Math.round(ms / 60000) + " min";
+  }
+  function fmtMin(min) {
+    if (min == null) return "—";
+    if (min < 60) return Math.round(min) + " min";
+    if (min < 1440) return (min / 60).toFixed(1) + " h";
+    return (min / 1440).toFixed(1) + " días";
+  }
+
+  // ---------- render dashboard ----------
+  function renderDashboard(r) {
+    var stamp = document.getElementById("dossier-stamp");
+    stamp.innerHTML = "<b>" + r.total + "</b> conversación" + (r.total === 1 ? "" : "es") + " · generado " + new Date().toLocaleDateString("es-CL", { day: "2-digit", month: "short", year: "numeric" });
+
+    var kpiGrid = document.getElementById("kpi-grid");
+    var pct = function (n) { return r.total ? Math.round((n / r.total) * 100) : 0; };
+    var lostAfterDocsPct = r.docReqCount ? Math.round((r.diedAfterDocsCount / r.docReqCount) * 100) : 0;
+
+    kpiGrid.innerHTML =
+      kpi(pct(r.outcomeCounts.cerrado || 0) + "%", "Tasa de cierre") +
+      kpi(r.total, "Conversaciones analizadas") +
+      kpi(fmtMin(r.avgResponseYoMin), "Tu tiempo de respuesta promedio") +
+      kpi(lostAfterDocsPct + "%", "De las que pidieron documentos, cortaron ahí", lostAfterDocsPct >= 40);
+
+    var barsEl = document.getElementById("outcome-bars");
+    barsEl.innerHTML = "";
+    var order = ["cerrado", "perdido_docs", "perdido_objecion", "perdido_silencio", "sin_calificar", "en_curso"];
+    order.forEach(function (key) {
+      var count = r.outcomeCounts[key] || 0;
+      var pctW = r.total ? (count / r.total) * 100 : 0;
+      var cls = key === "cerrado" ? "cerrado" : (key.indexOf("perdido") === 0 ? "perdido" : "");
+      barsEl.innerHTML +=
+        '<div class="bar-row"><div class="bar-label">' + OUTCOME_LABELS[key] + '</div>' +
+        '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + pctW + '%"></div></div>' +
+        '<div class="bar-count">' + count + ' (' + pct(count) + '%)</div></div>';
+    });
+
+    var tagsEl = document.getElementById("objection-tags");
+    var kws = Object.keys(r.objectionTally).sort(function (a, b) { return r.objectionTally[b] - r.objectionTally[a]; });
+    tagsEl.innerHTML = kws.length
+      ? kws.map(function (k) { return '<div class="kw-tag">' + escapeHtml(k) + '<span class="cnt">×' + r.objectionTally[k] + '</span></div>'; }).join("")
+      : '<span style="font-size:13px;color:var(--ink-dim);">No se detectaron frases de objeción conocidas.</span>';
+
+    var convList = document.getElementById("conv-list");
+    convList.innerHTML = "";
+    r.conversations.forEach(function (c, idx) {
+      convList.appendChild(renderConvCard(c, idx));
+    });
+  }
+
+  function kpi(num, lbl, alert) {
+    return '<div class="kpi' + (alert ? " alert" : "") + '"><div class="num">' + num + '</div><div class="lbl">' + lbl + '</div></div>';
+  }
+
+  function renderConvCard(c, idx) {
+    var card = document.createElement("div");
+    card.className = "conv-card";
+    var badgeClass = "outcome-" + c.outcome;
+    card.innerHTML =
+      '<div class="conv-head" data-idx="' + idx + '">' +
+        '<div><div class="conv-title">' + escapeHtml(c.name.replace(/\.txt$/i, "")) + '</div>' +
+        '<div class="conv-meta">' + fmtDate(c.firstDate).split(" ")[0] + ' → ' + fmtDate(c.lastDate).split(" ")[0] +
+          ' · ' + c.totalMsgs + ' mensajes (' + c.yoMsgs + ' tuyos / ' + c.clienteMsgs + ' cliente)</div></div>' +
+        '<div class="conv-head-right"><span class="outcome-badge ' + badgeClass + '">' + OUTCOME_LABELS[c.outcome] + '</span><span class="chev">▸</span></div>' +
+      '</div>' +
+      '<div class="conv-body"><div class="conv-body-inner">' +
+        '<div class="stat-line">Tu tiempo de respuesta promedio: <b>' + fmtMin(c.avgResponseYoMin) + '</b> · ' +
+          'Tiempo de respuesta del cliente: <b>' + fmtMin(c.avgResponseClienteMin) + '</b> · ' +
+          'Mayor silencio: <b>' + fmtDuration(c.maxGap) + '</b></div>' +
+        '<div class="events">' + c.events.map(function (e) { return '<div class="evt' + (e.warn ? " warn" : "") + '">' + escapeHtml(e.text) + '</div>'; }).join("") + '</div>' +
+      '</div></div>';
+    card.querySelector(".conv-head").addEventListener("click", function () { card.classList.toggle("open"); });
+    return card;
+  }
+
+  // ---------- motion: dossier reveal ----------
+  function animateCountUp(el, duration) {
+    var raw = el.textContent;
+    var m = /^(-?[\d.]+)(.*)$/.exec(raw);
+    if (!m) return;
+    var target = parseFloat(m[1]);
+    var decimals = (m[1].split(".")[1] || "").length;
+    var suffix = m[2];
+    var counter = { v: 0 };
+    gsap.to(counter, {
+      v: target, duration: duration || 1.1, ease: "power2.out",
+      onUpdate: function () { el.textContent = counter.v.toFixed(decimals) + suffix; }
+    });
+  }
+
+  function animateDashboardReveal() {
+    var dash = document.getElementById("dashboard");
+    gsap.killTweensOf(dash);
+    gsap.fromTo(dash, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .5, ease: "power3.out" });
+
+    var tl = gsap.timeline({ delay: .15 });
+    tl.fromTo("#kpi-grid .kpi", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .45, ease: "power3.out", stagger: .08 }, 0);
+    tl.fromTo("#outcome-bars .bar-row", { opacity: 0 }, { opacity: 1, duration: .35, stagger: .05 }, .1);
+    tl.to("#outcome-bars .bar-fill", { scaleX: 1, duration: .7, ease: "power3.out", stagger: .05 }, .15);
+    tl.fromTo("#objection-tags .kw-tag", { opacity: 0, x: -6 }, { opacity: 1, x: 0, duration: .3, stagger: .04 }, .35);
+    tl.fromTo("#conv-list .conv-card", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .35, stagger: .04 }, .4);
+
+    document.querySelectorAll("#kpi-grid .kpi .num").forEach(function (el) { animateCountUp(el, 1.1); });
+  }
+
+  // ---------- export ----------
+  document.getElementById("btn-print").addEventListener("click", function () { window.print(); });
+
+  document.getElementById("btn-download").addEventListener("click", function () {
+    if (!report) return;
+    var lines = [];
+    lines.push("INFORME DE CONVERSACIONES DE WHATSAPP — Danny Mera Seguros");
+    lines.push("Generado: " + new Date().toLocaleString("es-CL"));
+    lines.push("");
+    lines.push("RESUMEN GENERAL");
+    lines.push("Conversaciones analizadas: " + report.total);
+    lines.push("Tu tiempo de respuesta promedio: " + fmtMin(report.avgResponseYoMin));
+    lines.push("Conversaciones donde se pidieron documentos: " + report.docReqCount);
+    lines.push("De esas, cortaron justo después de pedir documentos: " + report.diedAfterDocsCount);
+    lines.push("");
+    lines.push("RESULTADOS");
+    Object.keys(OUTCOME_LABELS).forEach(function (k) {
+      lines.push("- " + OUTCOME_LABELS[k] + ": " + (report.outcomeCounts[k] || 0));
+    });
+    lines.push("");
+    lines.push("FRASES DE OBJECIÓN DETECTADAS");
+    Object.keys(report.objectionTally).forEach(function (k) {
+      lines.push("- \"" + k + "\": " + report.objectionTally[k] + " veces");
+    });
+    lines.push("");
+    lines.push("DETALLE POR CONVERSACIÓN");
+    report.conversations.forEach(function (c) {
+      lines.push("");
+      lines.push("## " + c.name + " — " + OUTCOME_LABELS[c.outcome]);
+      lines.push("Del " + fmtDate(c.firstDate) + " al " + fmtDate(c.lastDate) + " · " + c.totalMsgs + " mensajes");
+      lines.push("Tu tiempo de respuesta: " + fmtMin(c.avgResponseYoMin) + " · Respuesta del cliente: " + fmtMin(c.avgResponseClienteMin));
+      c.events.forEach(function (e) { lines.push("  · " + e.text); });
+    });
+
+    var blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "informe-whatsapp-" + new Date().toISOString().slice(0, 10) + ".txt";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  });
+
+  // entrance for the intake panel
+  gsap.fromTo("#dropzone", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .5, ease: "power3.out", delay: .1 });
+})();
+</script>
+
+</body>
+</html>

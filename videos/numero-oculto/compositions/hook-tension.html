@@ -1,0 +1,128 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0f3d3e;
+    }
+    .doc-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .doc {
+      position: relative;
+      width: 740px;
+      background: #f4f1e8;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      padding: 72px 64px;
+      font-family: "Inter", sans-serif;
+      color: #16211f;
+    }
+    .doc-heading {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #16211f;
+      opacity: 0.55;
+      margin-bottom: 36px;
+    }
+    .doc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(22, 33, 31, 0.14);
+      font-size: 32px;
+    }
+    .doc-row:first-of-type {
+      padding-top: 0;
+    }
+    .doc-label {
+      font-weight: 600;
+    }
+    .doc-row.highlight {
+      position: relative;
+    }
+    .doc-total-row {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 32px;
+      font-family: "Archivo Black", sans-serif;
+      font-size: 40px;
+    }
+    .circle-svg {
+      position: absolute;
+      left: -28px;
+      top: -14px;
+      width: calc(100% + 56px);
+      height: 130px;
+      overflow: visible;
+      pointer-events: none;
+    }
+    .tension-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 160px;
+      text-align: center;
+    }
+    .tension-line {
+      font-family: "Archivo Black", sans-serif;
+      color: #f4f1e8;
+      font-size: 68px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+  </style>
+  <div id="root" data-composition-id="hook-tension" data-width="1080" data-height="1920">
+    <div id="ht-doc-wrap" class="clip doc-wrap" data-start="0" data-duration="1.5" data-track-index="0">
+      <div class="doc" id="ht-doc-inner">
+        <div class="doc-heading">Cartola de crédito</div>
+        <div class="doc-row"><span class="doc-label">N° Cuota</span><span>12 / 48</span></div>
+        <div class="doc-row"><span class="doc-label">Monto cuota</span><span>$45.230</span></div>
+        <div class="doc-row highlight" id="ht-row-seguro" data-layout-allow-overflow>
+          <span class="doc-label">Seguro de desgravamen</span><span>$6.180</span>
+          <svg class="circle-svg" viewBox="0 0 400 130" preserveAspectRatio="none">
+            <ellipse
+              id="ht-circle"
+              cx="200"
+              cy="65"
+              rx="192"
+              ry="52"
+              fill="none"
+              stroke="#c9a227"
+              stroke-width="6"
+              pathLength="100"
+              stroke-dasharray="100 120"
+              stroke-dashoffset="110"
+            />
+          </svg>
+        </div>
+        <div class="doc-total-row"><span>Total cuota</span><span>$51.410</span></div>
+      </div>
+    </div>
+
+    <div id="ht-tension1-wrap" class="clip tension-wrap" data-start="1.5" data-duration="1.7" data-track-index="0">
+      <div class="tension-line" id="ht-tension1">Casi nadie sabe<br />que existe</div>
+    </div>
+
+    <div id="ht-tension2-wrap" class="clip tension-wrap" data-start="3.2" data-duration="1.8" data-track-index="0">
+      <div class="tension-line" id="ht-tension2" data-layout-allow-safe-zone>Y lo pagas<br />sin darte cuenta</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#ht-doc-inner", { opacity: 1, y: 0 }, 0);
+    tl.fromTo("#ht-circle", { strokeDashoffset: 110 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, 0.3);
+    tl.fromTo("#ht-tension1", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 1.5);
+    tl.fromTo("#ht-tension2", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.22, ease: "power4.out" }, 3.2);
+    window.__timelines["hook-tension"] = tl;
+  </script>
+</template>
