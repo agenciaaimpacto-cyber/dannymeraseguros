@@ -1,0 +1,38 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "CMF",
+      "text": "La CMF alerto por un correo falso que usa su nombre **con el asunto Infraccion grave**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El correo no viene",
+        "**de la CMF real.**"
+      ],
+      "sub": "La propia CMF pidio no abrir el enlace y eliminarlo de inmediato."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CMF nunca pide claves",
+        "**ni transferencias por correo.**"
+      ],
+      "sub": "Tampoco ofrece seguros o inversiones de esa forma, segun su propio comunicado."
+    },
+    {
+      "type": "stat",
+      "number": "0",
+      "unit": "veces",
+      "text": "la CMF te pedira una clave, un dato o una transferencia **por un correo que tu no pediste**",
+      "source": "Fuente: CMF Chile, 9 de diciembre de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Si te llega algo asi, **preguntame antes de hacer clic**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO VERIFICAR",
+      "text": "3 senales para saber si un aviso sobre tu credito o tu seguro **es real**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un aviso real no llega",
+        "**por un link que tu no pediste.**"
+      ],
+      "sub": "Si te escriben primero y te mandan un enlace para hacer clic, desconfia."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un aviso real no te pide",
+        "**clave, ClaveUnica ni numero de tarjeta.**"
+      ],
+      "sub": "Ninguna institucion seria te pide eso por correo o por WhatsApp."
+    },
+    {
+      "type": "proof",
+      "tag": "REGLA DE LA CMF",
+      "text": "Si tienes dudas, **llama o escribe por el canal oficial**, nunca por el link del mensaje",
+      "source": "Fuente: CMF Chile"
+    },
+    {
+      "type": "cta",
+      "text": "Si te llega algo a mi nombre, **confirmalo conmigo directo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}

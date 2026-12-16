@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "Portar tu seguro de desgravamen **no es algo que debas decidir con apuro**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es tu derecho,",
+        "**no una oferta por tiempo limitado.**"
+      ],
+      "sub": "La Ley 21.236 no le pone fecha de vencimiento a tu derecho a portar."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si alguien te apura",
+        "**o te presiona para decidir hoy mismo,**"
+      ],
+      "sub": "esa urgencia es la senal de alerta, no la portabilidad en si."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Tu derecho a portar **sigue vigente hasta que tu decidas**, no hasta que alguien mas lo diga",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Revisemos tu caso **sin apuro y sin costo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo."
+    }
+  ]
+}
