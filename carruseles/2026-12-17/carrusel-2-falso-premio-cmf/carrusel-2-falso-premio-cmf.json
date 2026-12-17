@@ -1,0 +1,38 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "CMF",
+      "text": "La CMF alerto por un falso **Premio Empresa del Ano 2026** que pide plata para publicarlo"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El correo llega a bancos",
+        "**y aseguradoras que la CMF fiscaliza.**"
+      ],
+      "sub": "Dice que ganaron un premio y piden pagar en dolares para aparecer en una edicion especial."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Todos los que reciben el correo",
+        "**ganan el mismo premio, en la misma categoria.**"
+      ],
+      "sub": "Esa repeticion es justamente la senal de que no es real."
+    },
+    {
+      "type": "stat",
+      "number": "0",
+      "unit": "veces",
+      "text": "la CMF te cobra o te pide plata **para entregarte algo que dice que ganaste**",
+      "source": "Fuente: CMF Chile, 11 de diciembre de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Si te llega algo asi, **preguntame antes de pagar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

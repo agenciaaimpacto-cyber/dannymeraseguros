@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ASI FUNCIONA EL FRAUDE",
+      "text": "Si hasta los bancos y aseguradoras **reciben correos falsos**, a ti tambien te puede llegar uno"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Los estafadores no solo",
+        "**imitan a tu banco.**"
+      ],
+      "sub": "Tambien imitan a la CMF, a SERNAC, o a cualquier nombre que inspire confianza."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La diferencia no esta",
+        "**en el logo ni en el diseno.**"
+      ],
+      "sub": "Esta en si te piden pagar o entregar datos antes de que recibas algo a cambio."
+    },
+    {
+      "type": "proof",
+      "tag": "REGLA SIMPLE",
+      "text": "Si algo real te va a dar plata o un beneficio, **no necesita que tu pongas la primera**",
+      "source": "Fuente: CMF Chile, Alertas Ciudadanas"
+    },
+    {
+      "type": "cta",
+      "text": "Si tienes dudas de un mensaje, **preguntame antes de responder**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "A diferencia de un premio, tu derecho a portar el seguro de desgravamen **no lo tienes que ganar**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ya es tuyo,",
+        "**desde que firmaste tu credito.**"
+      ],
+      "sub": "La Ley 21.236 no te pide cumplir ninguna meta ni calificar para nada."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Nadie te va a avisar",
+        "**que puedes cambiarlo.**"
+      ],
+      "sub": "El banco o la casa comercial no gana nada contandotelo."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Tu derecho a portar **existe, lo sepas o no, lo use alguien mas o no**",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Revisemos si tu credito **califica**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
