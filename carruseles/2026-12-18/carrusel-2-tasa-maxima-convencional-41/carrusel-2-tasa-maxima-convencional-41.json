@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTA SEMANA",
+      "text": "El Diario Oficial fijo en **41,02% anual** el limite legal para no caer en usura"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Se llama tasa de interes",
+        "**maxima convencional.**"
+      ],
+      "sub": "Ningun credito en pesos, no reajustable, de 90 dias o mas y hasta 50 UF, puede cobrar mas que eso."
+    },
+    {
+      "type": "stat",
+      "number": "41,02",
+      "unit": "% anual",
+      "text": "es el nuevo tope que publico la CMF el **15 de diciembre de 2026**"
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 18.010",
+      "text": "Cobrar por sobre ese limite **puede ser usura**, segun el Codigo Penal",
+      "source": "Fuente: CMF / Diario Oficial, Certificado N 12/2026"
+    },
+    {
+      "type": "cta",
+      "text": "Conocer tus derechos es el primer paso. El segundo es **revisar tu seguro**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

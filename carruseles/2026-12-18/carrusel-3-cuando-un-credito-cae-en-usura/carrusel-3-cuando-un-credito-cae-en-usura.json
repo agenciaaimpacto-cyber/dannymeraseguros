@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO FUNCIONA",
+      "text": "Cuando un credito **cae en usura**, no es una opinion: lo dice una formula legal"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La tasa de interes corriente",
+        "**la calcula la CMF.**"
+      ],
+      "sub": "Es el promedio que cobran los bancos en Chile por cada tipo de credito."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La tasa maxima convencional",
+        "**es ese promedio, mas un margen fijo por ley.**"
+      ],
+      "sub": "Pasar ese margen es lo que el Codigo Penal castiga como usura."
+    },
+    {
+      "type": "proof",
+      "tag": "ART. 472 CODIGO PENAL",
+      "text": "Usura es cobrar un interes que **excede el limite permitido**",
+      "source": "Fuente: CMF / Codigo Penal"
+    },
+    {
+      "type": "cta",
+      "text": "La misma logica aplica a tu seguro: **siempre se puede comparar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

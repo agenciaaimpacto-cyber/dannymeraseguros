@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Tu credito tiene un techo legal para la tasa que te cobran. Tu seguro de desgravamen **no tiene ese mismo techo**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La ley le pone un limite",
+        "**a cuanto te puede cobrar un credito.**"
+      ],
+      "sub": "Se llama tasa de interes maxima convencional."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero el precio de tu seguro de desgravamen",
+        "**no tiene ese mismo limite.**"
+      ],
+      "sub": "Lo fija la aseguradora con la que el banco tiene convenio, no tu."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Por eso tienes derecho a **comparar y portar** tu seguro a uno mas barato",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Revisemos cuanto estas pagando **tu** por el tuyo",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
