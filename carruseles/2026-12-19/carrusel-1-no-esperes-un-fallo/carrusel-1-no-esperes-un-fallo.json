@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Una corredora tuvo que ser **multada por tribunales** para devolver primas que no devengo"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Le cobraron a miles de clientes",
+        "**por un seguro que ya no necesitaban.**"
+      ],
+      "sub": "Prepagaron su credito y nadie les devolvio lo que no alcanzaron a usar."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu no tienes que esperar",
+        "**una multa ni un fallo** para reclamar lo tuyo."
+      ],
+      "sub": "El derecho a portar tu seguro de desgravamen ya es tuyo, hoy."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Puedes **comparar y portar** tu seguro de desgravamen cuando quieras",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Revisemos tu caso **antes de que tengas que reclamarlo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

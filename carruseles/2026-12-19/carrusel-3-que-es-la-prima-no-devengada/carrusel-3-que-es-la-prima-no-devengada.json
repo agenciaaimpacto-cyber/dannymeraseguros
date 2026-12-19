@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO FUNCIONA",
+      "text": "Que es exactamente la **prima no devengada** que puedes recuperar?"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Cuando contratas un seguro,",
+        "**pagas por adelantado todo el periodo.**"
+      ],
+      "sub": "Por ejemplo, un ano completo de cobertura de desgravamen."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si terminas el seguro antes",
+        "**queda una parte sin usar.**"
+      ],
+      "sub": "Esa parte, la que todavia no se 'devengo', es la que te deben devolver."
+    },
+    {
+      "type": "proof",
+      "tag": "CIRCULAR CMF N 2.114",
+      "text": "La aseguradora debe poner esa plata **a tu disposicion**, segun establece esa norma",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF)"
+    },
+    {
+      "type": "cta",
+      "text": "Mientras menos cuotas de tu credito hayas pagado, **mas prima sin usar te queda**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

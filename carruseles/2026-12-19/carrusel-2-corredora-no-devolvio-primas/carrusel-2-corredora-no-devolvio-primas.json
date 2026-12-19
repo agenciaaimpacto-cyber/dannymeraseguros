@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTA SEMANA",
+      "text": "La Corte de Santiago confirmo una multa de **10.000 UF** a una corredora de seguros"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El motivo: no ayudo a sus clientes",
+        "**a recuperar primas que no usaron.**"
+      ],
+      "sub": "Entre 2020 y 2024, mas de 21 mil personas prepagaron su credito automotriz."
+    },
+    {
+      "type": "stat",
+      "number": "119.552",
+      "unit": "UF",
+      "text": "en primas no devengadas que **no se devolvieron a tiempo**"
+    },
+    {
+      "type": "proof",
+      "tag": "ROL N 349-2025",
+      "text": "La Corte rechazo el reclamo y **mantuvo la multa** aplicada por la CMF",
+      "source": "Fuente: Diario Constitucional, 22 de mayo de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Si prepagaste un credito, puede que **te deban plata a ti tambien**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
