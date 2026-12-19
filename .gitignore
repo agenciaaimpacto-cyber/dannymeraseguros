@@ -1,5 +1,6 @@
 .claude/
 .DS_Store
+__pycache__/
 Contenido Carrusel/
 scripts/*.log
 
