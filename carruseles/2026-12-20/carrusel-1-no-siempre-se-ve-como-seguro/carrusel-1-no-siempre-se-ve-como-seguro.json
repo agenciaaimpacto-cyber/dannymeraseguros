@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SABIAS QUE...",
+      "text": "Lo que pagas por tu seguro de desgravamen **no siempre se ve como un seguro**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Viene mezclado dentro",
+        "**de tu dividendo o cuota mensual.**"
+      ],
+      "sub": "Casi nunca aparece desglosado como un cobro aparte."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si no sabes cuanto pagas,",
+        "**tampoco sabes si es caro.**"
+      ],
+      "sub": "Y no puedes comparar algo que no puedes ver."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Tienes derecho a pedir el desglose y **portar** tu seguro de desgravamen",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Te ayudo a revisar **que es lo que realmente pagas**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

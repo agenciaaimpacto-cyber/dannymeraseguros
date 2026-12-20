@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO FUNCIONA",
+      "text": "3 preguntas para hacerle a tu banco o casa comercial **sobre tu credito**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "1. Cuanto pago exactamente",
+        "**por el seguro de desgravamen?**"
+      ],
+      "sub": "No el total del dividendo, el monto del seguro solo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "2. Con que compania es ese seguro,",
+        "**y 3. hace cuanto no lo reviso?**"
+      ],
+      "sub": "Si no tienes esas respuestas, vale la pena pedirlas."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Con esas respuestas puedes **comparar y portar** a una compania mas barata",
+      "source": "Fuente: Biblioteca del Congreso Nacional (BCN)"
+    },
+    {
+      "type": "cta",
+      "text": "Si no sabes las respuestas, **yo te ayudo a conseguirlas**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

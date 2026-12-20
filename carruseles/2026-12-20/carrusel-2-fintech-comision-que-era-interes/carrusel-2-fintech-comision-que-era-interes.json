@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTA SEMANA",
+      "text": "La CMF multo a una fintech por llamar **'comision'** a lo que en realidad era interes"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Asi cobraba por sobre el limite legal",
+        "**sin que se notara en el nombre del cobro.**"
+      ],
+      "sub": "Afecto a 1.959 creditos entregados entre agosto y diciembre de 2023."
+    },
+    {
+      "type": "stat",
+      "number": "500",
+      "unit": "UF",
+      "text": "fue la multa que le aplico la CMF **por ese exceso**"
+    },
+    {
+      "type": "proof",
+      "tag": "RESOLUCION N 7.352",
+      "text": "El nombre del cobro no cambia lo que **realmente es**, segun la Ley 18.010",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF), 22 de julio de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Lo mismo aplica a tu credito: **pide que te desglosen cada cobro**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
