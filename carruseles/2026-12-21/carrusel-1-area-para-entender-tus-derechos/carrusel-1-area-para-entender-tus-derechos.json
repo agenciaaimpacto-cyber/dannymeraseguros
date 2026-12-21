@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "HOY",
+      "text": "La CMF creo un area dedicada a que la gente entienda **sus derechos financieros**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero el derecho a portar tu seguro de desgravamen",
+        "**no es algo que esa area tenga que inventar.**"
+      ],
+      "sub": "Ya existe hace años, en la Ley 20.448 y la Ley 21.236 de portabilidad."
+    },
+    {
+      "type": "stat",
+      "number": "2020",
+      "unit": "",
+      "text": "es el año en que la portabilidad financiera **entro en vigencia en Chile**"
+    },
+    {
+      "type": "proof",
+      "tag": "DERECHO VIGENTE",
+      "text": "No necesitas esperar ninguna reforma nueva: **puedes portar tu seguro hoy**",
+      "source": "Fuente: Biblioteca del Congreso Nacional, Ley N° 21.236"
+    },
+    {
+      "type": "cta",
+      "text": "No esperes a que alguien te lo recuerde: **revisemos tu caso**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

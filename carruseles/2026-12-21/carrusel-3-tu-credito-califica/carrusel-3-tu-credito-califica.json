@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ANTES DE ESCRIBIRME",
+      "text": "No todos los creditos pueden portar su seguro de desgravamen **con este tramite**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No gestionamos portabilidad para creditos",
+        "**Hipotecarios, de Cajas de Compensacion, ni de Forum.**"
+      ],
+      "sub": "Son restricciones propias del tramite, no un castigo a tu credito."
+    },
+    {
+      "type": "stat",
+      "number": "3",
+      "unit": "tipos",
+      "text": "de credito si pueden calificar: **consumo, automotriz y casa comercial**"
+    },
+    {
+      "type": "proof",
+      "tag": "FILTRO CLARO",
+      "text": "Mejor saberlo antes de mandar tus documentos **que despues de esperar una respuesta**",
+      "source": "Restriccion propia del servicio que opera Danny Mera, agente de Grupo Insurex"
+    },
+    {
+      "type": "cta",
+      "text": "Cuentame que tipo de credito tienes y **te digo si aplica**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

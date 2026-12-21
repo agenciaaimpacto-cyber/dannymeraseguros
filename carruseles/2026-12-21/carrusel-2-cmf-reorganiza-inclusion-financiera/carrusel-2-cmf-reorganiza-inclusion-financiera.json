@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTA SEMANA",
+      "text": "La CMF reorganizo su estructura y creo una direccion para **inclusion financiera**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La nueva Direccion General de Desarrollo de Mercado",
+        "**entro en vigencia este 21 de diciembre.**"
+      ],
+      "sub": "Absorbe la antigua Direccion de Desarrollo de Mercado y el Centro de Innovacion Financiera."
+    },
+    {
+      "type": "stat",
+      "number": "3",
+      "unit": "mandatos",
+      "text": "es lo que la CMF busca equilibrar: **prudencial, de conducta y de desarrollo de mercado**"
+    },
+    {
+      "type": "proof",
+      "tag": "MISMO REGULADOR",
+      "text": "Es la misma CMF que fiscaliza tu derecho a **portar tu seguro de desgravamen**",
+      "source": "Fuente: Diario Estrategia, 21 de diciembre de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Mientras la nueva direccion arranca, **informate tu mismo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}
