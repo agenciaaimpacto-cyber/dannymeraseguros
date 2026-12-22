@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SABIAS QUE...", "text": "Antes de aceptar un seguro de desgravamen nuevo, tienes derecho a **verlo por escrito**"},
+    {"type": "text", "lines": ["La ley de portabilidad no solo te deja", "cambiarte de seguro."], "sub": "Tambien obliga a mostrarte la comparacion en papel, antes de que decidas."},
+    {"type": "proof", "tag": "LEY 21.236", "text": "Un banco fue multado por **no entregar esa comparacion por escrito** al cambiar las condiciones de un credito", "source": "Fuente: Diario Constitucional, fallo Corte Suprema, octubre 2026"},
+    {"type": "text", "lines": ["Si alguien te ofrece portar tu seguro", "sin mostrarte numeros,"], "sub": "no esta cumpliendo lo que la ley exige."},
+    {"type": "cta", "text": "Quieres ver **tu comparacion por escrito**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

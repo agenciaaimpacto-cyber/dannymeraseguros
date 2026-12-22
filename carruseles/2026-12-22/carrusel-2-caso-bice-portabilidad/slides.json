@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "CASO REAL", "text": "La Corte Suprema confirmo que un banco **violo la ley de portabilidad financiera**"},
+    {"type": "text", "lines": ["El Banco BICE subio la tasa", "de un credito hipotecario"], "sub": "sin entregar la cotizacion ni la hoja resumen que la ley exige."},
+    {"type": "stat", "number": "72", "unit": "millones", "text": "es lo que debera pagar el banco (1.000 UTM), segun **dejo firme** la Corte Suprema"},
+    {"type": "proof", "tag": "LEY 21.236", "text": "La portabilidad financiera obliga a mostrarte, **por escrito**, las condiciones antes de que aceptes", "source": "Fuente: Diario Constitucional, 16 de octubre de 2026"},
+    {"type": "cta", "text": "Tu seguro de desgravamen tiene el **mismo derecho**", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos si tu credito califica, sin costo."}
+  ]
+}

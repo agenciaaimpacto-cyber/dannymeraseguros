@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ASI FUNCIONA", "text": "Pedirte documentos antes de decidir **no es sospechoso** - es lo que exige la ley"},
+    {"type": "text", "lines": ["Un banco fue multado", "por no entregar"], "sub": "la cotizacion y la hoja resumen de un credito, por escrito, antes de que el cliente aceptara (Corte Suprema, oct. 2026)."},
+    {"type": "text", "lines": ["Para portar tu seguro de desgravamen", "pasa lo mismo:"], "sub": "primero se revisan tus documentos, despues se te muestra la comparacion por escrito."},
+    {"type": "proof", "tag": "TRANSPARENCIA", "text": "Resumen de credito, poliza actual y carnet - cada uno tiene un **por que**, no son un tramite al azar", "source": "Fuente: mismo criterio de transparencia que exige la Ley 21.236"},
+    {"type": "cta", "text": "Quieres que revisemos **tus documentos**?", "button": "Escribeme por WhatsApp ->", "sub": "Te explicamos para que sirve cada uno, antes de pedirtelo."}
+  ]
+}
