@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "CASO REAL", "text": "La Corte Suprema amplio la nulidad de clausulas abusivas en un contrato de credito **y confirmo una multa**"},
+    {"type": "text", "lines": ["Una cooperativa electrica podia terminar", "la linea de credito de un cliente **cuando quisiera.**"], "sub": "Sin explicar que tan grave tenia que ser el incumplimiento."},
+    {"type": "proof", "tag": "ROL 12.263-2025", "text": "La Corte Suprema confirmo una multa de **85 UTM** (mas de $6,1 millones) contra la empresa", "source": "Fuente: Poder Judicial, 19 de noviembre de 2026"},
+    {"type": "text", "lines": ["Que anulen una clausula abusiva", "no le impide a la Corte **tambien multar** por la infraccion."], "sub": "Son dos cosas distintas, y las dos aplicaron."},
+    {"type": "cta", "text": "Tu credito tambien tiene un seguro atado? **Revisemos que el contrato este claro**", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

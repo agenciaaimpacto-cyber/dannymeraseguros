@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ACLARACION", "text": "Portar tu seguro de desgravamen **no significa cerrar tu cuenta ni tu tarjeta**"},
+    {"type": "text", "lines": ["Solo cambia quien asegura tu credito,", "no el resto de tu relacion con tu banco."], "sub": "Tu cuenta, tu tarjeta y tus otros productos financieros siguen exactamente igual."},
+    {"type": "proof", "tag": "LEY 21.236", "text": "La portabilidad que regula esta ley es especifica para **el seguro atado a tu credito**, no para el resto de tu producto financiero", "source": "Fuente: CMF Educa / Ley de Portabilidad Financiera N 21.236"},
+    {"type": "text", "lines": ["Lo unico que cambia es quien", "cobra y responde por ese seguro."], "sub": "Tu credito, tu cuenta y tu tarjeta no se tocan."},
+    {"type": "cta", "text": "Quieres revisar **tu caso, sin tocar nada mas**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

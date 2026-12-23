@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ASI FUNCIONA", "text": "No toda clausula de un contrato financiero **vale lo mismo ante un tribunal**"},
+    {"type": "text", "lines": ["La ley del consumidor dice que una clausula", "es abusiva si **deja todo el poder de decidir**"], "sub": "en manos de la empresa, sin condiciones claras para el cliente."},
+    {"type": "proof", "tag": "LEY 19.496, ART. 16", "text": "Una clausula que le permite a la empresa **terminar el contrato a su criterio**, sin definir cuando, puede ser declarada nula", "source": "Fuente: Ley N 19.496 sobre Proteccion de los Derechos de los Consumidores"},
+    {"type": "text", "lines": ["Esto aplica a cualquier contrato financiero,", "no solo a bancos o aseguradoras grandes."], "sub": "La Corte Suprema lo acaba de confirmar contra una cooperativa electrica."},
+    {"type": "cta", "text": "Quieres que revisemos **tu contrato de seguro de desgravamen**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}
