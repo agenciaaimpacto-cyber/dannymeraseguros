@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "CASO REAL - CHILE", "text": "La Corte obligo a una aseguradora a cubrir a una afiliada con **cancer de mama**"},
+    {"type": "text", "lines": ["Ella contrato la poliza en octubre de 2025.", "Se hizo examenes preventivos despues", "y el diagnostico llego en noviembre."], "sub": ""},
+    {"type": "text", "lines": ["La aseguradora nego la cobertura", "alegando que el examen fue", "**antes de firmar la poliza.**"], "sub": ""},
+    {"type": "proof", "tag": "CORTE DE APELACIONES DE RANCAGUA", "text": "La Corte resolvio que un examen previo **no basta por si solo** para negar una cobertura", "source": "Fuente: Poder Judicial, 3 de diciembre de 2026"},
+    {"type": "cta", "text": "Quieres entender bien tu poliza **antes de que pase algo asi?**", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

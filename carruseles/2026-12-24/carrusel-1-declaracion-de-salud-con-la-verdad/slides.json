@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SABIAS QUE...", "text": "Al portar tu seguro de desgravamen, te van a pedir una nueva **declaracion de salud**"},
+    {"type": "text", "lines": ["Es un formulario donde declaras", "tu estado de salud actual."], "sub": "Llenalo completo y con la verdad."},
+    {"type": "proof", "tag": "ARTICULO 591, CODIGO DE COMERCIO", "text": "Si la llenas bien, la ley protege a **quien declaro la verdad**, no a quien despues dice que algo faltaba", "source": "Fuente: Poder Judicial, fallo Corte de Apelaciones de Rancagua"},
+    {"type": "text", "lines": ["No es un tramite para desconfiar de ti.", "Es para comparar tu seguro actual", "con uno **mas barato.**"], "sub": ""},
+    {"type": "cta", "text": "Quieres portar tu seguro **sin dejar nada a medias?**", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

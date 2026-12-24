@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "EDUCATIVO", "text": "Que es una **preexistencia** en un seguro, y cuando si puede usarse para negarte cobertura"},
+    {"type": "text", "lines": ["Preexistencia es una enfermedad", "o condicion que **ya sabias** que tenias", "antes de firmar la poliza."], "sub": ""},
+    {"type": "text", "lines": ["No es preexistencia solo porque", "te hiciste un examen despues de firmar", "o porque algo aparecio **mas tarde.**"], "sub": ""},
+    {"type": "proof", "tag": "CODIGO DE COMERCIO, ART. 591", "text": "Probar la preexistencia es tarea de **la aseguradora**, no tuya", "source": "Fuente: fallos citados por el Poder Judicial de Chile"},
+    {"type": "cta", "text": "Tienes dudas sobre tu propia poliza?", "button": "Escribeme por WhatsApp ->", "sub": "Te ayudo a revisarla sin costo."}
+  ]
+}
