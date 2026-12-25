@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ESTA SEMANA", "text": "Dos medios distintos contaron, **la misma semana**, la misma historia"},
+    {"type": "text", "lines": ["El 21 de diciembre, una persona conto", "como **recupero plata** de su credito de consumo."], "sub": "Dos dias despues, otro medio explico el mismo mecanismo."},
+    {"type": "text", "lines": ["No es publicidad de una empresa.", "Es un derecho que **la gente ya esta usando.**"], "sub": ""},
+    {"type": "proof", "tag": "PUBLIMETRO, 23 DIC 2026", "text": "Si pagaste tu seguro por adelantado y tu credito termina antes, **te deben la parte que no usaste**", "source": "Fuente: Publimetro"},
+    {"type": "cta", "text": "Quieres saber si tu credito califica?", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."}
+  ]
+}

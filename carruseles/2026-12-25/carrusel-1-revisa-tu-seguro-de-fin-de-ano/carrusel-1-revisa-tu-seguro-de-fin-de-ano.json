@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "FIN DE ANO", "text": "Revisaste tus gastos del ano? **El seguro de tu credito tambien se revisa**"},
+    {"type": "text", "lines": ["Diciembre es cuando mas gente revisa", "cuentas, suscripciones y gastos fijos."], "sub": "El seguro de tu credito tambien es un gasto fijo - y se puede comparar."},
+    {"type": "text", "lines": ["Tu credito trae un seguro de desgravamen", "**que el banco eligio, no tu.**"], "sub": "Por convenio con una aseguradora especifica."},
+    {"type": "proof", "tag": "LEY 21.236", "text": "Tienes derecho a **portar** ese seguro a una compania mas barata", "source": "Fuente: CMF Educa / Ley de Portabilidad Financiera"},
+    {"type": "cta", "text": "Antes de que termine el ano, **revisa cuanto puedes recuperar**", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - te respondo yo, sin costo."}
+  ]
+}

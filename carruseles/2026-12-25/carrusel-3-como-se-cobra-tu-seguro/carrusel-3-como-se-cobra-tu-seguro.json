@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "OJO CON ESTO", "text": "No todos los seguros de credito se devuelven igual"},
+    {"type": "text", "lines": ["Si pagaste el seguro **completo, al inicio**", "del credito, ahi si hay devolucion."], "sub": "Por el periodo que todavia no usaste."},
+    {"type": "text", "lines": ["Si el seguro se cobra **mes a mes,**", "dentro de la misma cuota,"], "sub": "No existe una prima adelantada que devolver."},
+    {"type": "proof", "tag": "PUBLIMETRO, 23 DIC 2026", "text": "Lo primero que hay que revisar es **como te cobran el seguro**, no solo cuanto", "source": "Fuente: Publimetro"},
+    {"type": "cta", "text": "No sabes como te lo estan cobrando?", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - te lo reviso yo, sin costo."}
+  ]
+}
