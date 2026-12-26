@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "Crees que necesitas el **permiso del banco** para portar tu seguro?"},
+    {"type": "text", "lines": ["No es asi.", "La ley te da **el derecho a cambiarte**"], "sub": "sin pedirle autorizacion a quien te dio el credito."},
+    {"type": "text", "lines": ["El banco no pierde nada si te cambias:", "**tu cuota, tasa y plazo no cambian.**"], "sub": "Solo cambia la aseguradora del seguro de desgravamen."},
+    {"type": "proof", "tag": "LEY 21.236", "text": "Portar tu seguro es un **tramite entre tu y la aseguradora nueva**, no una negociacion con el banco", "source": "Fuente: CMF Educa / Ley de Portabilidad Financiera"},
+    {"type": "cta", "text": "Nadie tiene que darte permiso para esto", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - te explico el tramite, sin costo."}
+  ]
+}

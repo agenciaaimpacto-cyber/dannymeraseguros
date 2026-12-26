@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ESTUDIO U. DE CHILE", "text": "El mismo seguro te puede costar **13 veces mas**, segun donde este tu credito"},
+    {"type": "text", "lines": ["Academicos de la Universidad de Chile", "compararon el seguro de desgravamen"], "sub": "en creditos de consumo versus creditos hipotecarios."},
+    {"type": "text", "lines": ["Es el mismo seguro de vida.", "**La persona asegurada es la misma.**"], "sub": "La diferencia no es el riesgo, es como se fija el precio."},
+    {"type": "proof", "tag": "EMOL, 22 DIC 2026", "text": "En consumo, cada banco fija su propia prima **sin licitacion de por medio**", "source": "Fuente: Emol / Facultad de Economia y Negocios, U. de Chile"},
+    {"type": "cta", "text": "Tu credito es de consumo? Puede que estes pagando de mas", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - reviso tu caso sin costo."}
+  ]
+}

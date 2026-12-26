@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA RAZON DETRAS", "text": "Por que tu seguro hipotecario **se licita** y el de tu credito de consumo no?"},
+    {"type": "text", "lines": ["El seguro de un credito hipotecario", "se asigna por **licitacion publica.**"], "sub": "Varias aseguradoras compiten y gana la mas barata."},
+    {"type": "text", "lines": ["En un credito de consumo,", "**no existe esa licitacion.**"], "sub": "La institucion que te presta elige la aseguradora que quiere."},
+    {"type": "proof", "tag": "EMOL, 22 DIC 2026", "text": "Sin competencia de por medio, **no hay nadie empujando el precio hacia abajo**", "source": "Fuente: Emol / Facultad de Economia y Negocios, U. de Chile"},
+    {"type": "cta", "text": "Si nadie compite por tu seguro, compara tu mismo", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - te muestro una alternativa mas barata."}
+  ]
+}
