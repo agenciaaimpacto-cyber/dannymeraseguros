@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "Crees que portar tu seguro de desgravamen implica **notaria y tramites de propiedad**?"},
+    {"type": "text", "lines": ["Eso aplica a creditos hipotecarios.", "**Tu credito de consumo es distinto.**"], "sub": "No tiene garantia real de por medio."},
+    {"type": "text", "lines": ["Portar tu seguro de desgravamen", "**no pasa por ningun conservador.**"], "sub": "Es un tramite directo entre tu y la aseguradora nueva."},
+    {"type": "proof", "tag": "CMF EDUCA", "text": "Tu modalidad de portabilidad es la **mas simple de las dos que existen**", "source": "Fuente: CMF Educa / Ley 21.236"},
+    {"type": "cta", "text": "Sin notaria, sin conservador, sin letra chica", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - te explico el tramite real, sin costo."}
+  ]
+}

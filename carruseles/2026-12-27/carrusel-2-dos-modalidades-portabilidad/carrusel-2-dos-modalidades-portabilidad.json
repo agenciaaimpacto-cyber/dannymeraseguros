@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "CMF EDUCA", "text": "La portabilidad financiera tiene **dos modalidades distintas**"},
+    {"type": "text", "lines": ["Con subrogacion:", "**para hipotecarios y creditos con garantia.**"], "sub": "Requiere inscribir el cambio en el Conservador de Bienes Raices."},
+    {"type": "text", "lines": ["Sin subrogacion:", "**para el resto de los productos financieros.**"], "sub": "Tu indicas que contratas nuevo y que cierras con el proveedor anterior."},
+    {"type": "proof", "tag": "LEY 21.236", "text": "Tu seguro de desgravamen de credito de consumo **siempre usa la modalidad sin subrogacion**", "source": "Fuente: CMF Educa"},
+    {"type": "cta", "text": "La modalidad simple es la que te corresponde a ti", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - reviso tu caso sin costo."}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "DERECHO POCO CONOCIDO", "text": "Tu aseguradora actual tiene que entregarte un documento **gratis, en 5 dias**"},
+    {"type": "text", "lines": ["Se llama certificado de liquidacion.", "**Detalla tu poliza vigente.**"], "sub": "Lo tiene que emitir tu proveedor actual, sin costo para ti."},
+    {"type": "stat", "number": "5", "unit": "dias habiles bancarios", "text": "es el plazo maximo que fija la norma de portabilidad para entregarte **ese certificado**"},
+    {"type": "proof", "tag": "CMF EDUCA", "text": "Sin ese certificado, **no puedes comparar bien tu seguro actual con uno nuevo**", "source": "Fuente: CMF Educa / Ley 21.236"},
+    {"type": "cta", "text": "Te ayudo a pedir ese certificado y comparar", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - sin costo, sin compromiso."}
+  ]
+}
