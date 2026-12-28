@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DATO TECNICO",
+      "text": "Portar tu **credito** y portar tu **seguro** no son el mismo tramite"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "En un credito social de CCAF,",
+        "**la ley solo le exige igualar una tasa.**"
+      ],
+      "sub": "Eso aplica si te vas a refinanciar el credito completo con otra entidad."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El seguro de desgravamen",
+        "**va por otra via, y no siempre se puede portar.**"
+      ],
+      "sub": "Depende del tipo de institucion que te dio el credito."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "Antes de escribirme conviene saber **de donde viene tu credito**, no solo cuanto debes",
+      "source": "Fuente: SUSESO / Ley 21.236"
+    },
+    {
+      "type": "cta",
+      "text": "Cuentame el tipo de credito y la institucion, **y te digo si tu seguro se puede portar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "Tu credito puede traer **dos seguros distintos**, no uno solo"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El de desgravamen cubre tu deuda",
+        "**si tu falleces o quedas invalido.**"
+      ],
+      "sub": "El de cesantia cubre tus cuotas si pierdes el trabajo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Son productos distintos,",
+        "**de companias distintas, con primas distintas.**"
+      ],
+      "sub": "Confundirlos te hace perder de vista cual puedes portar."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "El derecho a portar y pedir devolucion de prima **aplica al seguro de desgravamen**",
+      "source": "Fuente: CMF Educa / Ley 21.236"
+    },
+    {
+      "type": "cta",
+      "text": "Revisamos cual de los dos tienes y **cuanto puedes recuperar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}

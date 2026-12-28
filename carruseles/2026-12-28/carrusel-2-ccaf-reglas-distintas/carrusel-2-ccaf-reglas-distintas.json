@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SUSESO",
+      "text": "Si tu credito es de una Caja de Compensacion, **las reglas cambian por completo**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ahi el seguro de desgravamen",
+        "**es obligatorio por ley, no por convenio.**"
+      ],
+      "sub": "La Ley 18.833 regula el credito social de las CCAF."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La CCAF licita el seguro",
+        "**o se autoasegura - tu no eliges la compania.**"
+      ],
+      "sub": "Y lo que se porta ahi es el credito, no el seguro."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 18.833 / LEY 21.236",
+      "text": "Por eso este servicio **no gestiona portabilidad de CCAF**, Hipotecarios ni Forum",
+      "source": "Fuente: SUSESO - Boletin SUSESO 2026 N 2"
+    },
+    {
+      "type": "cta",
+      "text": "Si tu credito es de banco o casa comercial, **si podemos revisarlo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te digo si tu caso aplica."
+    }
+  ]
+}
