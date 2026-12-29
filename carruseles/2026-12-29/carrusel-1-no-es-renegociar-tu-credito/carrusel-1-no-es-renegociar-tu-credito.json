@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "Portar tu seguro de desgravamen **no es lo mismo que renegociar tu credito**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu credito sigue igual:",
+        "**mismo banco, mismo plazo, misma tasa.**"
+      ],
+      "sub": "Lo unico que cambia es quien asegura esa deuda."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No hay que renegociar nada",
+        "**ni pedirle permiso al banco para portar el seguro.**"
+      ],
+      "sub": "Es un contrato aparte, con una aseguradora distinta."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "La portabilidad del seguro de desgravamen **se tramita con la aseguradora**, no con tu banco",
+      "source": "Fuente: CMF Educa - Ley 21.236"
+    },
+    {
+      "type": "cta",
+      "text": "Cuentame los datos de tu credito y **te digo si tu seguro se puede portar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}

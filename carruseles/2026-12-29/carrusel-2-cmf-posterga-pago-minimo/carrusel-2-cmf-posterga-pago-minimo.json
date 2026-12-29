@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTA SEMANA",
+      "text": "La CMF se **echo para atras** con el alza del pago minimo de las tarjetas de credito"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Iba a subir desde diciembre,",
+        "**sumando las cuotas sin interes al pago minimo.**"
+      ],
+      "sub": "El calendario original lo subia 25% cada seis meses."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El propio regulador vio el riesgo",
+        "**de que mas gente cayera en mora.**"
+      ],
+      "sub": "Por eso postergo el primer aumento un año completo."
+    },
+    {
+      "type": "stat",
+      "number": "12",
+      "unit": "MESES",
+      "text": "de plazo extra que dio la CMF **antes de subir el pago minimo**"
+    },
+    {
+      "type": "cta",
+      "text": "Si tu dividendo tambien incluye un seguro caro, **revisemos cuanto puedes aligerarlo**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - te respondo yo, sin costo."
+    }
+  ]
+}

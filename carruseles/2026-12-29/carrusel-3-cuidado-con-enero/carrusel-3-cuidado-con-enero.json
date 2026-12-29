@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DATO UTIL",
+      "text": "Las compras de diciembre **llegan a tu tarjeta en enero**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pagar solo el minimo",
+        "**no es gratis: sigue generando interes.**"
+      ],
+      "sub": "El pago minimo no cubre toda tu deuda, solo una parte."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La propia CMF frenó una norma",
+        "**justo para no empujar a mas gente a la mora.**"
+      ],
+      "sub": "Si el regulador se preocupa por eso, vale la pena que tu tambien."
+    },
+    {
+      "type": "proof",
+      "tag": "NCG N 537",
+      "text": "Revisar el estado de cuenta antes de pagar **evita sorpresas en enero**",
+      "source": "Fuente: Comision para el Mercado Financiero (CMF), 27 de noviembre de 2026"
+    },
+    {
+      "type": "cta",
+      "text": "Si tu credito tambien trae un seguro de desgravamen caro, **podemos aligerar esa parte**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}
