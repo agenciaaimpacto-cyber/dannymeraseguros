@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DATO UTIL - SERNAC",
+      "text": "Al comparar creditos, SERNAC dice que mires el **Costo Total del Credito**, no la cuota"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La cuota puede verse baja",
+        "**y el costo total ser mas alto igual.**"
+      ],
+      "sub": "Ahi se esconden los seguros asociados al credito."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El seguro de desgravamen",
+        "**es parte de ese costo total.**"
+      ],
+      "sub": "Si pagas uno caro, tu costo total sube sin que lo notes."
+    },
+    {
+      "type": "proof",
+      "tag": "SERNAC",
+      "text": "Comparar por **Costo Total del Credito y CAE**, no solo por la cuota, muestra la alternativa real mas barata",
+      "source": "Fuente: SERNAC - Derechos del Consumidor Financiero"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres bajar esa parte de tu costo total, **revisemos tu seguro de desgravamen**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}

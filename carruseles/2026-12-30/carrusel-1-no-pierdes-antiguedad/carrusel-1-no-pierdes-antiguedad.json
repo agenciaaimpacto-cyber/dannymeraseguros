@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "OJO CON ESTO",
+      "text": "Portar tu seguro de desgravamen **no te hace perder tu antiguedad como cliente del banco**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu antiguedad, tu historial",
+        "**y tu linea de credito quedan donde siempre: en el banco.**"
+      ],
+      "sub": "Lo unico que cambia es quien asegura esa deuda especifica."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Portar el seguro no es cerrar nada",
+        "**ni empezar de cero con tu banco.**"
+      ],
+      "sub": "Es un contrato aparte, con una aseguradora nueva."
+    },
+    {
+      "type": "proof",
+      "tag": "LEY 21.236",
+      "text": "La portabilidad del seguro **no toca tu relacion con el banco**, solo la poliza",
+      "source": "Fuente: CMF Educa - Ley de Portabilidad Financiera"
+    },
+    {
+      "type": "cta",
+      "text": "Cuentame los datos de tu credito y **te digo si tu seguro se puede portar**",
+      "button": "Escribeme por WhatsApp ->",
+      "sub": "+56 9 5793 8503 - sin costo, sin compromiso."
+    }
+  ]
+}
