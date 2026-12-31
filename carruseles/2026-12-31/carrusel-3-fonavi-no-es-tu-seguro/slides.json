@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "NO TE CONFUNDAS", "text": "El nuevo fondo para el pie de tu casa **no es tu seguro de desgravamen**"},
+    {"type": "text", "lines": ["El Fonavi ayuda a ahorrar", "para comprar una vivienda,", "con un **bono del Estado**", "sobre lo que tu ahorras."], "sub": "Es un beneficio nuevo, para quien aun no tiene el credito."},
+    {"type": "stat", "number": "2", "unit": "cosas", "text": "distintas: **ahorrar para el pie** de una casa futura y **portar el seguro** de un credito que ya tienes"},
+    {"type": "proof", "tag": "SI YA TIENES UN CREDITO", "text": "Lo que te sirve hoy no es el Fonavi, es **portar** el seguro de desgravamen que viene atado a tu credito actual", "source": "Fuente: Ley 21.236 de Portabilidad Financiera"},
+    {"type": "cta", "text": "Ya tienes un credito y quieres **revisar tu seguro**?", "button": "Escribeme por WhatsApp ->", "sub": "Te digo si tu caso califica, sin costo."}
+  ]
+}

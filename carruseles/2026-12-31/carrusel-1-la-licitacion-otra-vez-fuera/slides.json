@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE CERRO EL TRAMITE", "text": "El Congreso **termino** de tramitar la reforma al mercado de capitales"},
+    {"type": "text", "lines": ["Desde que entro en septiembre,", "nunca incluyo obligar a licitar", "el **seguro de desgravamen**", "de los creditos de consumo."], "sub": "Sigue asignandose por convenio con el banco, no por competencia."},
+    {"type": "stat", "number": "3", "unit": "meses", "text": "tardo el proyecto completo en pasar por **ambas camaras del Congreso**"},
+    {"type": "proof", "tag": "LEY 20.448 / LEY 21.236", "text": "Nadie te va a obligar a portar tu seguro. Pero **ya tienes ese derecho hoy**, sin esperar ninguna reforma", "source": "Fuente: Ley 20.448 y Ley 21.236 de Portabilidad Financiera"},
+    {"type": "cta", "text": "Quieres saber cuanto puedes **recuperar tu**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}

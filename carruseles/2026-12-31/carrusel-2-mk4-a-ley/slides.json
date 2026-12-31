@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "22 DIC 2026", "text": "La reforma al mercado de capitales **ya quedo despachada a ley**"},
+    {"type": "text", "lines": ["Trae ahorro para el pie de", "la vivienda con bono estatal", "y un **Fondo Nacional para", "la Vivienda (Fonavi).**"], "sub": "Diputados aprobo los cambios del Senado el 22 de diciembre."},
+    {"type": "stat", "number": "2", "unit": "camaras", "text": "aprobaron el proyecto completo antes de pasar a **promulgacion**"},
+    {"type": "proof", "tag": "LA MISMA REFORMA", "text": "La licitacion del seguro de desgravamen **nunca entro** a este proyecto, ni siquiera en su version final", "source": "Fuente: Diario Financiero, Cooperativa, Emol, Pauta"},
+    {"type": "cta", "text": "Tu credito trae un seguro **que no elegiste**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos si puedes portarlo y cuanto recuperas."}
+  ]
+}
