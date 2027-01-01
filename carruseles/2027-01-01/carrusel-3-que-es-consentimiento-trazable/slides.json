@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SABIAS QUE...", "text": "La ley ya dice que **tus datos financieros son tuyos**, no del banco"},
+    {"type": "text", "lines": ["Tu permiso para compartirlos", "tiene que ser **explicito,", "revocable y trazable.**"], "sub": "Ley Fintec, articulo 16 (Ley N° 21.521)."},
+    {"type": "stat", "number": "100%", "unit": "manual", "text": "es, por ahora, como se comparten esos datos entre instituciones: los envias tu"},
+    {"type": "proof", "tag": "POR ESO", "text": "Hoy **tu mismo** reunes y envias tus documentos para portar tu seguro", "source": "Fuente: Ley N° 21.521 / CMF"},
+    {"type": "cta", "text": "Prefieres hacerlo bien, de una vez?", "button": "Escribeme por WhatsApp ->", "sub": "Te digo exactamente que documentos necesito y para que."}
+  ]
+}

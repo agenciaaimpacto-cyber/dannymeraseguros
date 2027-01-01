@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "22 DIC 2026", "text": "La CMF abrio una **nueva consulta** para ajustar el Sistema de Finanzas Abiertas"},
+    {"type": "text", "lines": ["Propone mas plazo y mas", "gradualidad para que bancos", "y aseguradoras **compartan", "tus datos con tu permiso.**"], "sub": "Informe normativo CMF, diciembre de 2026."},
+    {"type": "stat", "number": "2027", "unit": "", "text": "julio sigue siendo la fecha programada para que el sistema **por fin empiece** a operar"},
+    {"type": "proof", "tag": "MIENTRAS TANTO", "text": "Portar tu seguro de desgravamen **sigue siendo un tramite manual**, no automatico", "source": "Fuente: CMF / Diario Estrategia"},
+    {"type": "cta", "text": "Tienes un credito con seguro atado?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo, hoy mismo."}
+  ]
+}

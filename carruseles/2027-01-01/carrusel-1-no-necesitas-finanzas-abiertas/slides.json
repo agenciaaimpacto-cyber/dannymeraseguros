@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "AÑO NUEVO", "text": "No necesitas esperar a que **Finanzas Abiertas** funcione para portar tu seguro"},
+    {"type": "text", "lines": ["La CMF sigue ajustando", "las reglas de ese sistema", "**para que parta en 2027.**"], "sub": "Mientras tanto, tu derecho a portar ya existe hoy."},
+    {"type": "stat", "number": "2020", "unit": "", "text": "es el año de la **Ley N° 21.236**, la que ya te permite cambiarte de seguro de desgravamen"},
+    {"type": "proof", "tag": "HOY, NO EN 2027", "text": "**Portar tu seguro** no depende de ningun sistema nuevo que todavia no parte", "source": "Fuente: CMF / Ley 21.236"},
+    {"type": "cta", "text": "Quieres saber cuanto puedes **recuperar tu**?", "button": "Escribeme por WhatsApp ->", "sub": "Revisamos tu caso sin costo."}
+  ]
+}
