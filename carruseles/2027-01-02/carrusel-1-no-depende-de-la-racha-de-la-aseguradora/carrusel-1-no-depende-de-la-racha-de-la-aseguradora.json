@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SABIAS QUE...", "text": "Da igual si a tu aseguradora **le fue bien o mal** este año"},
+    {"type": "text", "lines": ["Tu derecho a portar el seguro", "de desgravamen no depende", "**de los resultados de nadie.**"], "sub": "Funciona igual si la compania gano mucho o perdio plata."},
+    {"type": "stat", "number": "21.236", "unit": "", "text": "es la **Ley de Portabilidad Financiera** que te da este derecho, pase lo que pase en el mercado"},
+    {"type": "proof", "tag": "TU DECISION, NO LA DEL MERCADO", "text": "**Portar tu seguro** es un derecho tuyo, no un beneficio que depende de como le va a la aseguradora", "source": "Fuente: CMF / Ley 21.236"},
+    {"type": "cta", "text": "Quieres saber cuanto puedes **recuperar tu?**", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."}
+  ]
+}

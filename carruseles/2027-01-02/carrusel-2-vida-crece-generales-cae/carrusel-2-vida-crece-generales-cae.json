@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "30 DIC 2026", "text": "La CMF confirmo que los seguros generales **perdieron 35,6%** de sus utilidades en 2026"},
+    {"type": "text", "lines": ["El golpe se concentro en el", "ramo de terremoto y tsunami,", "**dentro de seguros generales.**"], "sub": "Informe Financiero del Mercado Asegurador, CMF, 30 de diciembre de 2026."},
+    {"type": "stat", "number": "11,0%", "unit": "", "text": "crecieron en ventas los seguros de vida — la categoria donde vive **tu seguro de desgravamen**"},
+    {"type": "proof", "tag": "NO ES LA MISMA CATEGORIA", "text": "Tu seguro de desgravamen **no esta en el segmento que cayo** este año", "source": "Fuente: CMF / Diario Estrategia"},
+    {"type": "cta", "text": "Quieres saber cuanto puedes **recuperar tu?**", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."}
+  ]
+}

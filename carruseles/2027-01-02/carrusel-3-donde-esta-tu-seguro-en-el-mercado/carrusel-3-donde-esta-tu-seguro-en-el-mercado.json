@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "DATO DEL INFORME CMF", "text": "La industria aseguradora **vendio 6% mas** en 2026... y gano 9,8% menos"},
+    {"type": "text", "lines": ["Vender mas no siempre", "significa ganar mas.", "**Los costos tambien suben.**"], "sub": "Pasa con aseguradoras, bancos y cualquier negocio."},
+    {"type": "stat", "number": "862,7", "unit": "US$M", "text": "fueron las utilidades de toda la industria aseguradora **entre enero y septiembre de 2026**"},
+    {"type": "proof", "tag": "POR QUE IMPORTA", "text": "Entender esto ayuda a leer **cualquier cifra** que te muestren para justificar un precio o un seguro", "source": "Fuente: CMF, Informe Financiero del Mercado Asegurador"},
+    {"type": "cta", "text": "Quieres saber cuanto puedes **recuperar tu?**", "button": "Escribeme por WhatsApp ->", "sub": "+56 9 5793 8503 - revisamos tu caso sin costo."}
+  ]
+}
